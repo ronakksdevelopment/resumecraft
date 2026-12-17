@@ -1,0 +1,2269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ResumeCraft - Your Story. Your Career. Your Future.</title>
+<meta name="description" content="ResumeCraft: a free, browser-only resume, CV and biodata builder. No login, no payment, no server. Built for Tripura Kaushal Mahotsav Job Fair and everyone, everywhere.">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="preconnect" href="https://cdnjs.cloudflare.com">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer">
+<!-- html2canvas for PNG export -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js" integrity="sha512-BNaRQnYJYiPSqHHDb58B0yaPfCu+Wgds8Gp/gU33kqBtgNS4tSPHuGibyoeqMV/TJlSKda6FXzoEyYGjTe+vXA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<style>
+/* ======================================================
+   ResumeCraft - Design Tokens
+   ====================================================== */
+:root{
+  --bg:#ffffff; --bg-soft:#f7f7f7; --bg-elevated:#ffffff;
+  --ink:#111111; --ink-soft:#4a4a4a; --ink-faint:#8a8a8a;
+  --line:#e2e2e2; --line-strong:#cfcfcf;
+  --accent:#111111; --accent-contrast:#ffffff;
+  --danger:#b3261e; --success:#1e6b3e; --warn:#8a6d1d;
+  --radius:10px; --radius-sm:6px;
+  --shadow-sm:0 1px 2px rgba(0,0,0,0.06);
+  --shadow-md:0 4px 14px rgba(0,0,0,0.08);
+  --shadow-lg:0 10px 30px rgba(0,0,0,0.12);
+  --sidebar-w:260px; --topbar-h:60px;
+  --font-ui:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+  --font-serif:'Georgia','Times New Roman',serif;
+  color-scheme: light;
+}
+*{box-sizing:border-box;}
+html,body{height:100%;}
+body{
+  margin:0; font-family:var(--font-ui); color:var(--ink); background:var(--bg-soft);
+  -webkit-font-smoothing:antialiased; line-height:1.5;
+}
+a{color:inherit;}
+button{font-family:inherit;}
+img{max-width:100%;}
+::selection{background:#111;color:#fff;}
+
+/* Scrollbars */
+::-webkit-scrollbar{width:10px;height:10px;}
+::-webkit-scrollbar-track{background:transparent;}
+::-webkit-scrollbar-thumb{background:var(--line-strong);border-radius:8px;}
+::-webkit-scrollbar-thumb:hover{background:var(--ink-faint);}
+
+/* Visually hidden (for accessible labels) */
+.sr-only{
+  position:absolute; width:1px; height:1px; padding:0; margin:-1px;
+  overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0;
+}
+.skip-link{
+  position:absolute; left:8px; top:-48px; background:#111; color:#fff;
+  padding:10px 16px; border-radius:6px; z-index:9999; transition:top .15s ease;
+}
+.skip-link:focus{top:8px;}
+
+/* Focus visibility */
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible,
+textarea:focus-visible, [tabindex]:focus-visible{
+  outline:2px solid #111; outline-offset:2px;
+}
+
+/* ======================================================
+   Layout shell
+   ====================================================== */
+#app{min-height:100vh; display:flex; flex-direction:column;}
+
+/* Event banner */
+.event-banner{
+  background:#111; color:#fff; font-size:13px; padding:10px 16px;
+  display:flex; align-items:center; gap:10px; flex-wrap:wrap; justify-content:center;
+  text-align:center; position:relative;
+}
+.event-banner strong{font-weight:700;}
+.event-banner .tag{
+  background:rgba(255,255,255,0.15); padding:2px 8px; border-radius:20px; font-size:11px;
+  text-transform:uppercase; letter-spacing:.04em;
+}
+.event-banner .close-banner{
+  background:transparent;border:none;color:#fff;cursor:pointer;opacity:.75;
+  font-size:14px;padding:4px 8px;position:absolute;right:6px;top:6px;
+}
+.event-banner .close-banner:hover{opacity:1;}
+.event-banner.hidden{display:none;}
+
+/* Topbar */
+.topbar{
+  height:var(--topbar-h); background:#fff; border-bottom:1px solid var(--line);
+  display:flex; align-items:center; gap:14px; padding:0 18px; position:sticky; top:0; z-index:50;
+}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px;letter-spacing:-.01em;}
+.brand .logo-mark{
+  width:34px;height:34px;flex-shrink:0;display:flex;align-items:center;justify-content:center;
+}
+.brand .logo-mark img{
+  width:100%;height:100%;object-fit:contain;display:block;
+}
+.brand small{display:block;font-weight:500;font-size:10.5px;color:var(--ink-faint);letter-spacing:.02em;}
+.topbar-spacer{flex:1;}
+.topbar-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap;}
+
+.btn{
+  display:inline-flex;align-items:center;gap:7px; border-radius:var(--radius-sm);
+  border:1px solid var(--line-strong); background:#fff; color:#111; padding:8px 13px;
+  font-size:13.5px; font-weight:600; cursor:pointer; transition:background .15s,border-color .15s,transform .05s;
+  white-space:nowrap;
+}
+.btn:hover{background:#f2f2f2;}
+.btn:active{transform:translateY(1px);}
+.btn-primary{background:#111;color:#fff;border-color:#111;}
+.btn-primary:hover{background:#2b2b2b;}
+.btn-ghost{border-color:transparent;background:transparent;}
+.btn-ghost:hover{background:#f2f2f2;}
+.btn-sm{padding:5px 9px;font-size:12.5px;}
+.btn-danger{color:var(--danger);border-color:#e9c7c4;}
+.btn-danger:hover{background:#fdf1f0;}
+.btn-icon{width:34px;height:34px;padding:0;justify-content:center;}
+.btn[disabled]{opacity:.45;cursor:not-allowed;}
+
+.hamburger-btn{display:none;}
+
+/* Main shell: sidebar + editor + preview */
+.main-shell{flex:1;display:flex;min-height:0;}
+
+/* Sidebar */
+.sidebar{
+  width:var(--sidebar-w); background:#fff; border-right:1px solid var(--line);
+  overflow-y:auto; flex-shrink:0; padding:14px 0 40px;
+}
+.sidebar-section-title{
+  font-size:11px; text-transform:uppercase; letter-spacing:.07em; color:var(--ink-faint);
+  padding:14px 18px 6px; font-weight:700;
+}
+.nav-item{
+  display:flex; align-items:center; gap:11px; width:100%; text-align:left; padding:10px 18px;
+  background:transparent; border:none; cursor:pointer; font-size:14px; color:var(--ink-soft);
+  border-left:3px solid transparent; font-weight:500;
+}
+.nav-item i{width:18px;text-align:center;color:var(--ink-faint);font-size:14px;}
+.nav-item:hover{background:var(--bg-soft);}
+.nav-item.active{background:#f2f2f2;color:#111;font-weight:700;border-left-color:#111;}
+.nav-item.active i{color:#111;}
+.nav-badge{
+  margin-left:auto; font-size:10.5px; background:#eee; border-radius:10px; padding:1px 7px; color:var(--ink-soft);
+}
+.nav-badge.ok{background:#e6f4ea;color:var(--success);}
+
+/* Editor column */
+.editor-col{
+  flex:1 1 50%; min-width:0; overflow-y:auto; padding:26px 28px 80px; background:var(--bg-soft);
+}
+.editor-col .form-card:first-child{margin-top:0;}
+
+/* Preview column */
+.preview-col{
+  flex:1 1 50%; min-width:0; overflow-y:auto; background:#efefef; padding:26px 18px 60px;
+  display:flex; flex-direction:column; align-items:center;
+}
+.preview-toolbar{
+  width:100%; max-width:860px; display:flex; align-items:center; gap:10px; margin-bottom:16px; flex-wrap:wrap;
+  justify-content:center;
+}
+.zoom-group{display:flex;align-items:center;gap:4px;background:#fff;border:1px solid var(--line-strong);border-radius:8px;padding:3px;}
+.zoom-label{font-size:12px;min-width:42px;text-align:center;color:var(--ink-soft);}
+.page-nav{display:flex;align-items:center;gap:6px;background:#fff;border:1px solid var(--line-strong);border-radius:8px;padding:3px 8px;font-size:12.5px;}
+
+/* Mobile preview toggle button row */
+.view-toggle-row{display:none;gap:8px;padding:10px 18px;background:#fff;border-bottom:1px solid var(--line);}
+.view-toggle-row .btn{flex:1;justify-content:center;}
+.view-toggle-row .btn.active{background:#111;color:#fff;border-color:#111;}
+
+/* ======================================================
+   Form Elements
+   ====================================================== */
+.form-card{
+  background:#fff; border:1px solid var(--line); border-radius:var(--radius); padding:20px 20px 10px;
+  margin-bottom:18px; box-shadow:var(--shadow-sm);
+}
+.form-card-header{display:flex;align-items:center;gap:10px;margin-bottom:4px;}
+.form-card-header h2{font-size:17px;margin:0;font-weight:800;letter-spacing:-.01em;}
+.form-card-header .hint{font-size:12.5px;color:var(--ink-faint);font-weight:400;margin-left:auto;}
+.form-card-desc{font-size:12.5px;color:var(--ink-faint);margin:2px 0 14px;}
+
+.field-row{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px;}
+.field-row.cols-3{grid-template-columns:1fr 1fr 1fr;}
+.field{display:flex;flex-direction:column;gap:5px;margin-bottom:14px;}
+.field label{font-size:12.5px;font-weight:700;color:var(--ink-soft);display:flex;align-items:center;gap:6px;}
+.field label .req{color:var(--danger);}
+.field label .opt{color:var(--ink-faint);font-weight:400;font-size:11px;}
+.field input[type=text],.field input[type=email],.field input[type=tel],.field input[type=date],
+.field input[type=url],.field input[type=number],.field select,.field textarea{
+  padding:9px 11px; border:1px solid var(--line-strong); border-radius:var(--radius-sm); font-size:13.5px;
+  font-family:inherit; background:#fff; color:#111; width:100%;
+}
+.field textarea{resize:vertical;min-height:72px;line-height:1.5;}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:#111;}
+.field .char-count{font-size:11px;color:var(--ink-faint);text-align:right;}
+.field .error-msg{font-size:11.5px;color:var(--danger);display:none;align-items:center;gap:5px;}
+.field.has-error input,.field.has-error textarea,.field.has-error select{border-color:var(--danger);}
+.field.has-error .error-msg{display:flex;}
+.checkbox-row{display:flex;align-items:center;gap:9px;margin:10px 0;}
+.checkbox-row input[type=checkbox]{width:17px;height:17px;accent-color:#111;cursor:pointer;}
+.checkbox-row label{font-size:13.5px;font-weight:600;cursor:pointer;}
+
+.chip-input-wrap{display:flex;gap:8px;}
+.chip-input-wrap input{flex:1;}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:10px;}
+.chip{
+  display:inline-flex;align-items:center;gap:6px;background:#f2f2f2;border:1px solid var(--line-strong);
+  border-radius:20px;padding:5px 7px 5px 12px;font-size:12.5px;font-weight:600;
+}
+.chip button{background:none;border:none;cursor:pointer;color:var(--ink-faint);width:18px;height:18px;border-radius:50%;}
+.chip button:hover{background:#ddd;color:#111;}
+
+/* Repeatable entry blocks (experience, education...) */
+.entry-block{
+  border:1px solid var(--line); border-radius:8px; padding:14px 14px 4px; margin-bottom:14px; background:#fcfcfc; position:relative;
+}
+.entry-block-head{display:flex;align-items:center;gap:8px;margin-bottom:10px;}
+.entry-block-head .drag-handle{cursor:grab;color:var(--ink-faint);padding:4px;}
+.entry-block-head .entry-title{font-weight:700;font-size:13.5px;flex:1;}
+.entry-actions{display:flex;gap:4px;}
+.entry-actions button{
+  background:none;border:none;cursor:pointer;color:var(--ink-faint);width:28px;height:28px;border-radius:6px;font-size:13px;
+}
+.entry-actions button:hover{background:#eee;color:#111;}
+.entry-actions button.remove-btn:hover{color:var(--danger);background:#fdf1f0;}
+.entry-block.dragging{opacity:.5;}
+.entry-block.drag-over{border-color:#111;border-style:dashed;}
+
+.add-entry-btn{
+  width:100%; padding:11px; border:1.5px dashed var(--line-strong); background:#fff; border-radius:8px;
+  cursor:pointer; font-weight:700; font-size:13px; color:var(--ink-soft); margin-bottom:18px; display:flex;
+  align-items:center; justify-content:center; gap:8px;
+}
+.add-entry-btn:hover{border-color:#111;color:#111;background:#fafafa;}
+
+/* Photo uploader */
+.photo-upload-box{
+  display:flex; align-items:center; gap:16px; flex-wrap:wrap;
+}
+.photo-preview{
+  width:90px;height:110px;border:1.5px dashed var(--line-strong);border-radius:6px;background:var(--bg-soft);
+  display:flex;align-items:center;justify-content:center;overflow:hidden;flex-shrink:0;color:var(--ink-faint);font-size:11px;text-align:center;
+}
+.photo-preview img{width:100%;height:100%;object-fit:cover;}
+
+/* AI panel */
+.ai-panel{background:#fbfbfb;}
+.ai-key-section{
+  background:#fff; border:1px solid var(--line); border-radius:8px; padding:14px; margin-bottom:16px;
+}
+.ai-key-section .status-dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--ink-faint);margin-right:6px;}
+.ai-key-section .status-dot.connected{background:var(--success);}
+.ai-tools-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:16px;}
+.ai-tool-btn{
+  display:flex;flex-direction:column;align-items:flex-start;gap:4px;padding:12px;border:1px solid var(--line-strong);
+  border-radius:8px;background:#fff;cursor:pointer;text-align:left;
+}
+.ai-tool-btn:hover{border-color:#111;background:#fafafa;}
+.ai-tool-btn i{font-size:15px;}
+.ai-tool-btn .t{font-weight:700;font-size:13px;}
+.ai-tool-btn .d{font-size:11.5px;color:var(--ink-faint);}
+.ai-output-box{
+  border:1px solid var(--line-strong); border-radius:8px; padding:12px; background:#fff; font-size:13px;
+  white-space:pre-wrap; min-height:60px; margin-top:10px; line-height:1.55;
+}
+.ai-loading{display:flex;align-items:center;gap:10px;color:var(--ink-soft);font-size:13px;padding:8px 0;}
+.spinner{
+  width:16px;height:16px;border:2px solid #ddd;border-top-color:#111;border-radius:50%;
+  animation:spin .7s linear infinite;
+}
+@keyframes spin{to{transform:rotate(360deg);}}
+.ai-error{
+  background:#fdf1f0;color:var(--danger);padding:10px 12px;border-radius:8px;font-size:12.5px;margin-top:10px;
+  display:flex;gap:8px;align-items:flex-start;
+}
+
+/* Completeness / ATS */
+.completeness-bar-wrap{background:#eee;border-radius:20px;height:10px;overflow:hidden;margin:8px 0 4px;}
+.completeness-bar-fill{height:100%;background:#111;border-radius:20px;transition:width .3s ease;}
+.completeness-list{list-style:none;padding:0;margin:10px 0 0;font-size:12.5px;}
+.completeness-list li{display:flex;align-items:center;gap:8px;padding:4px 0;color:var(--ink-soft);}
+.completeness-list li i.fa-circle-check{color:var(--success);}
+.completeness-list li i.fa-circle-xmark{color:var(--ink-faint);}
+
+.keyword-match-chip{display:inline-flex;align-items:center;gap:5px;background:#eee;border-radius:14px;padding:3px 10px;font-size:11.5px;margin:3px 4px 0 0;}
+.keyword-match-chip.found{background:#e6f4ea;color:var(--success);}
+.keyword-match-chip.missing{background:#fdf1f0;color:var(--danger);}
+
+/* ======================================================
+   A4 Resume Preview
+   ====================================================== */
+.page-stack{display:flex;flex-direction:column;gap:22px;align-items:center;}
+.a4-page{
+  background:#fff; width:210mm; min-height:297mm; box-shadow:var(--shadow-lg); position:relative;
+  transform-origin:top center; padding:16mm 16mm; overflow:hidden;
+}
+.a4-page.page-inactive{display:none;}
+.resume-doc{font-family:var(--font-ui); color:#1a1a1a; font-size:13px; line-height:1.5;}
+.resume-doc *{box-sizing:border-box;}
+.resume-doc h1.r-name{font-size:26px;margin:0 0 2px;font-weight:800;letter-spacing:-.01em;}
+.resume-doc .r-title{font-size:14px;color:#444;font-weight:600;margin:0 0 10px;}
+.resume-doc .r-contact{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:11.5px;color:#333;margin-bottom:6px;}
+.resume-doc .r-contact span{display:inline-flex;align-items:center;gap:5px;}
+.resume-doc .r-header{border-bottom:2px solid #111;padding-bottom:12px;margin-bottom:14px;display:flex;gap:16px;justify-content:space-between;}
+.resume-doc .r-header-text{flex:1;min-width:0;}
+.resume-doc .r-photo{width:28mm;height:35mm;object-fit:cover;border:1px solid #ccc;flex-shrink:0;}
+.resume-doc .r-photo-placeholder{
+  width:28mm;height:35mm;border:1.5px dashed #999;flex-shrink:0;display:flex;align-items:center;justify-content:center;
+  font-size:9px;color:#999;text-align:center;padding:4px;
+}
+.resume-doc section.r-section{margin-bottom:13px;}
+.resume-doc h2.r-sec-title{
+  font-size:12.5px; text-transform:uppercase; letter-spacing:.06em; font-weight:800; margin:0 0 7px;
+  border-bottom:1px solid #999; padding-bottom:3px;
+}
+.resume-doc .r-item{margin-bottom:9px;}
+.resume-doc .r-item-top{display:flex;justify-content:space-between;gap:10px;font-weight:700;font-size:13px;}
+.resume-doc .r-item-sub{display:flex;justify-content:space-between;gap:10px;font-size:11.5px;color:#444;font-style:italic;margin-bottom:3px;}
+.resume-doc .r-item-desc{font-size:12px;color:#222;white-space:pre-wrap;}
+.resume-doc ul.r-bullets{margin:4px 0 0;padding-left:16px;}
+.resume-doc ul.r-bullets li{margin-bottom:2px;}
+.resume-doc .r-skills-grid{display:flex;flex-wrap:wrap;gap:6px;}
+.resume-doc .r-skill-chip{border:1px solid #999;border-radius:3px;padding:2px 8px;font-size:11px;}
+.resume-doc .r-two-col{display:flex;gap:18px;}
+.resume-doc .r-two-col > div{flex:1;min-width:0;}
+.resume-doc .r-declaration{display:flex;justify-content:space-between;margin-top:18px;font-size:12px;}
+.resume-doc .r-signature-line{margin-top:30px;border-top:1px solid #888;width:140px;text-align:center;padding-top:4px;font-size:11px;}
+.resume-doc a{color:#111;text-decoration:underline;}
+.resume-doc .r-empty-note{color:#aaa;font-style:italic;font-size:12px;}
+
+/* Template skins */
+.tpl-classic .r-sec-title{border-bottom:1px solid #999;}
+.tpl-modern .r-header{border-bottom:4px solid #111;}
+.tpl-modern h2.r-sec-title{background:#111;color:#fff;padding:4px 8px;border-bottom:none;}
+.tpl-minimal .r-header{border-bottom:1px solid #ccc;}
+.tpl-minimal h2.r-sec-title{border-bottom:none;border-top:1px solid #333;padding-top:5px;}
+.tpl-compact .resume-doc{font-size:11.5px;}
+.tpl-compact .r-item{margin-bottom:6px;}
+.tpl-formal .r-header{text-align:center;display:block;}
+.tpl-formal .r-header-text{text-align:center;}
+.tpl-formal .r-contact{justify-content:center;}
+.tpl-formal .r-photo,.tpl-formal .r-photo-placeholder{margin:0 auto 8px;}
+
+/* ======================================================
+   Modals
+   ====================================================== */
+.modal-overlay{
+  position:fixed; inset:0; background:rgba(0,0,0,0.5); display:flex; align-items:center; justify-content:center;
+  z-index:200; padding:20px;
+}
+.modal-overlay.hidden{display:none;}
+.modal-box{
+  background:#fff; border-radius:12px; max-width:640px; width:100%; max-height:88vh; overflow-y:auto;
+  box-shadow:var(--shadow-lg); padding:24px;
+}
+.modal-box.modal-lg{max-width:900px;}
+.modal-head{display:flex;align-items:center;gap:10px;margin-bottom:16px;}
+.modal-head h2{margin:0;font-size:19px;font-weight:800;}
+.modal-head button{margin-left:auto;}
+.modal-foot{display:flex;justify-content:flex-end;gap:10px;margin-top:20px;}
+
+/* Final review modal content */
+.review-check-item{display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);font-size:13.5px;}
+.review-check-item:last-child{border-bottom:none;}
+.review-check-item i.ok{color:var(--success);}
+.review-check-item i.warn{color:var(--warn);}
+
+/* Toast */
+.toast-wrap{position:fixed;bottom:20px;right:20px;z-index:500;display:flex;flex-direction:column;gap:10px;}
+.toast{
+  background:#111;color:#fff;padding:12px 16px;border-radius:8px;font-size:13.5px;box-shadow:var(--shadow-md);
+  display:flex;align-items:center;gap:10px;min-width:220px;animation:toast-in .2s ease;
+}
+.toast.error{background:#b3261e;}
+.toast.success{background:#1e6b3e;}
+@keyframes toast-in{from{opacity:0;transform:translateY(10px);}to{opacity:1;transform:translateY(0);}}
+
+/* Welcome / quick-start */
+.mode-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0;}
+.mode-card{
+  border:1.5px solid var(--line-strong);border-radius:10px;padding:16px;cursor:pointer;text-align:left;background:#fff;
+}
+.mode-card:hover{border-color:#111;}
+.mode-card i{font-size:20px;margin-bottom:8px;display:block;}
+.mode-card .t{font-weight:800;font-size:14px;margin-bottom:3px;}
+.mode-card .d{font-size:12px;color:var(--ink-faint);}
+
+/* Settings grid */
+.settings-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+.swatch-row{display:flex;gap:8px;flex-wrap:wrap;}
+.swatch{
+  width:34px;height:34px;border-radius:50%;border:2px solid var(--line-strong);cursor:pointer;display:flex;align-items:center;justify-content:center;
+}
+.swatch.selected{border-color:#111;box-shadow:0 0 0 2px #fff inset;}
+
+/* Print styles */
+@media print{
+  body *{visibility:hidden !important;}
+  #printArea, #printArea *{visibility:visible !important;}
+  #printArea{position:absolute;left:0;top:0;width:100%;margin:0;padding:0;}
+  .a4-page{box-shadow:none !important;margin:0 !important;width:210mm !important;min-height:297mm !important;
+    page-break-after:always; transform:none !important;}
+  .a4-page:last-child{page-break-after:auto;}
+  @page{size:A4 portrait;margin:0;}
+}
+
+/* ======================================================
+   Responsive
+   ====================================================== */
+@media (max-width:1180px){
+  .ai-tools-grid{grid-template-columns:1fr;}
+  .settings-grid{grid-template-columns:1fr;}
+}
+@media (max-width:980px){
+  .sidebar{
+    position:fixed; left:0; top:var(--topbar-h); bottom:0; z-index:100; transform:translateX(-100%);
+    transition:transform .2s ease; box-shadow:var(--shadow-lg);
+  }
+  body.event-banner-visible .sidebar{top:calc(var(--topbar-h) + 44px);}
+  .sidebar.open{transform:translateX(0);}
+  .hamburger-btn{display:inline-flex;}
+  .main-shell{position:relative;}
+  .view-toggle-row{display:flex;}
+  .editor-col,.preview-col{flex-basis:100%;width:100%;}
+  .editor-col.hide-mobile,.preview-col.hide-mobile{display:none;}
+  .field-row{grid-template-columns:1fr;}
+  .field-row.cols-3{grid-template-columns:1fr;}
+  .ai-tools-grid{grid-template-columns:1fr;}
+  .brand span.brand-text{display:none;}
+}
+@media (max-width:600px){
+  .a4-page{width:100%;min-height:auto;padding:7mm;}
+  .topbar{padding:0 10px;gap:8px;}
+  .editor-col{padding:16px 12px 70px;}
+  .preview-col{padding:16px 8px 40px;}
+  .mode-grid{grid-template-columns:1fr;}
+}
+
+/* Utility */
+.flex{display:flex;}
+.gap-8{gap:8px;}
+.mt-0{margin-top:0;}
+.muted{color:var(--ink-faint);}
+.text-center{text-align:center;}
+.hidden{display:none !important;}
+.w-full{width:100%;}
+</style>
+</head>
+<body>
+<a href="#mainHeading" class="skip-link">Skip to main content</a>
+
+<div id="app">
+
+  <!-- ===================== EVENT BANNER ===================== -->
+  <div class="event-banner" id="eventBanner" role="note" aria-label="Job fair event information">
+    <span class="tag">Event Info</span>
+    <span><i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+      <strong>Tripura Kaushal Mahotsav – Mega Job Fair</strong> · Dec 18, 2026 · 9 AM–5 PM · International Exhibition Centre, Hapania, Agartala ·
+      9,000+ reported vacancies across 50+ employers. <em>This is event information only, not a guarantee of employment.</em>
+    </span>
+    <button class="close-banner" id="closeBannerBtn" aria-label="Dismiss this announcement">&times;</button>
+  </div>
+
+  <!-- ===================== TOPBAR ===================== -->
+  <header class="topbar">
+    <button class="btn btn-icon hamburger-btn" id="hamburgerBtn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="sidebar">
+      <i class="fa-solid fa-bars" aria-hidden="true"></i>
+    </button>
+    <div class="brand" id="mainHeading">
+      <span class="logo-mark"><img src="data:image/png;base64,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" alt="ResumeCraft logo"></span>
+      <span class="brand-text">ResumeCraft<br><small>Your Story. Your Career. Your Future.</small></span>
+    </div>
+    <div class="topbar-spacer"></div>
+    <div class="topbar-actions">
+      <button class="btn" id="quickStartTopBtn"><i class="fa-solid fa-bolt" aria-hidden="true"></i><span>Quick Start</span></button>
+      <button class="btn" id="sampleBtn"><i class="fa-solid fa-file-circle-plus" aria-hidden="true"></i><span>Load Sample</span></button>
+      <button class="btn" id="importBtn"><i class="fa-solid fa-upload" aria-hidden="true"></i><span>Import</span></button>
+      <button class="btn" id="exportJsonBtn"><i class="fa-solid fa-download" aria-hidden="true"></i><span>Export JSON</span></button>
+      <button class="btn btn-danger" id="resetBtn"><i class="fa-solid fa-trash" aria-hidden="true"></i><span>Reset</span></button>
+      <button class="btn btn-primary" id="finishBtn"><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span>Review &amp; Download</span></button>
+    </div>
+    <input type="file" id="importFileInput" accept="application/json" class="sr-only" aria-label="Choose JSON file to import">
+  </header>
+
+  <!-- Mobile view toggle -->
+  <div class="view-toggle-row" role="tablist" aria-label="Switch between editor and preview">
+    <button class="btn active" id="toggleEditorBtn" role="tab" aria-selected="true"><i class="fa-solid fa-pen" aria-hidden="true"></i> Edit</button>
+    <button class="btn" id="togglePreviewBtn" role="tab" aria-selected="false"><i class="fa-solid fa-eye" aria-hidden="true"></i> Preview</button>
+  </div>
+
+  <div class="main-shell">
+    <!-- ===================== SIDEBAR ===================== -->
+    <nav class="sidebar" id="sidebar" aria-label="Resume sections">
+      <div class="sidebar-section-title">Document Type</div>
+      <button class="nav-item" data-panel="docType"><i class="fa-solid fa-swatchbook" aria-hidden="true"></i> Template &amp; Mode</button>
+
+      <div class="sidebar-section-title">Build</div>
+      <button class="nav-item active" data-panel="personal"><i class="fa-solid fa-user" aria-hidden="true"></i> Personal Info<span class="nav-badge" id="badge-personal">0</span></button>
+      <button class="nav-item" data-panel="summary"><i class="fa-solid fa-align-left" aria-hidden="true"></i> Summary / Objective</button>
+      <button class="nav-item" data-panel="education"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> Education<span class="nav-badge" id="badge-education">0</span></button>
+      <button class="nav-item" data-panel="experience"><i class="fa-solid fa-briefcase" aria-hidden="true"></i> Work Experience<span class="nav-badge" id="badge-experience">0</span></button>
+      <button class="nav-item" data-panel="internships"><i class="fa-solid fa-user-clock" aria-hidden="true"></i> Internships<span class="nav-badge" id="badge-internships">0</span></button>
+      <button class="nav-item" data-panel="projects"><i class="fa-solid fa-diagram-project" aria-hidden="true"></i> Projects<span class="nav-badge" id="badge-projects">0</span></button>
+      <button class="nav-item" data-panel="skills"><i class="fa-solid fa-screwdriver-wrench" aria-hidden="true"></i> Skills</button>
+      <button class="nav-item" data-panel="certifications"><i class="fa-solid fa-certificate" aria-hidden="true"></i> Certifications &amp; Awards<span class="nav-badge" id="badge-certifications">0</span></button>
+      <button class="nav-item" data-panel="volunteering"><i class="fa-solid fa-hand-holding-heart" aria-hidden="true"></i> Volunteering<span class="nav-badge" id="badge-volunteering">0</span></button>
+      <button class="nav-item" data-panel="references"><i class="fa-solid fa-address-card" aria-hidden="true"></i> References<span class="nav-badge" id="badge-references">0</span></button>
+      <button class="nav-item" data-panel="additional"><i class="fa-solid fa-list" aria-hidden="true"></i> Hobbies &amp; Declaration</button>
+
+      <div class="sidebar-section-title">Smart Tools</div>
+      <button class="nav-item" data-panel="ai"><i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i> AI Resume Assistant</button>
+      <button class="nav-item" data-panel="ats"><i class="fa-solid fa-bullseye" aria-hidden="true"></i> ATS Keyword Match</button>
+      <button class="nav-item" data-panel="layout"><i class="fa-solid fa-sliders" aria-hidden="true"></i> Layout &amp; Design</button>
+
+      <div class="sidebar-section-title">Resume Health</div>
+      <div style="padding:6px 18px 10px;">
+        <div class="completeness-bar-wrap"><div class="completeness-bar-fill" id="sidebarCompletenessFill" style="width:0%"></div></div>
+        <div class="muted" style="font-size:11.5px;" id="sidebarCompletenessText">0% complete</div>
+      </div>
+    </nav>
+
+    <!-- ===================== EDITOR COLUMN ===================== -->
+    <main class="editor-col" id="editorCol">
+
+      <!-- ---------- Template & Mode ---------- -->
+      <section class="form-card" data-section-panel="docType">
+        <div class="form-card-header"><h2><i class="fa-solid fa-swatchbook" aria-hidden="true"></i> Template &amp; Document Mode</h2></div>
+        <p class="form-card-desc">Choose the document type and visual template. All templates are clean black-and-white and print-ready.</p>
+
+        <div class="field">
+          <label for="docModeSelect">Document Mode</label>
+          <select id="docModeSelect">
+            <option value="resume">Resume (general)</option>
+            <option value="cv">CV (Curriculum Vitae)</option>
+            <option value="biodata">Biodata (incl. personal details)</option>
+            <option value="fresher">Fresher Resume</option>
+            <option value="professional">Professional / Experienced Resume</option>
+            <option value="government">Government Job Resume</option>
+            <option value="international">International Resume</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="tplSelect">Template Style</label>
+          <select id="tplSelect">
+            <option value="classic">Classic - traditional serif-like headings</option>
+            <option value="modern">Modern - bold section bars</option>
+            <option value="minimal">Minimal - ultra clean lines</option>
+            <option value="compact">Compact - tighter spacing, more content per page</option>
+            <option value="formal">Formal / Centered - centered header (good for biodata)</option>
+          </select>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="fontFamilySelect">Font Family</label>
+            <select id="fontFamilySelect">
+              <option value="var(--font-ui)">Sans (Inter/System)</option>
+              <option value="Georgia, 'Times New Roman', serif">Serif (Georgia)</option>
+              <option value="'Courier New', monospace">Monospace</option>
+              <option value="Arial, sans-serif">Arial</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="fontSizeSelect">Base Font Size</label>
+            <select id="fontSizeSelect">
+              <option value="11.5">Small (11.5px)</option>
+              <option value="13" selected>Medium (13px)</option>
+              <option value="14.5">Large (14.5px)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="pageCountSelect">Page Count Limit</label>
+            <select id="pageCountSelect">
+              <option value="1">1 Page</option>
+              <option value="2">2 Pages</option>
+              <option value="3">3 Pages</option>
+              <option value="0">Unlimited (auto-flow)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="marginSelect">Page Margins</label>
+            <select id="marginSelect">
+              <option value="10">Narrow (10mm)</option>
+              <option value="16" selected>Standard (16mm)</option>
+              <option value="22">Wide (22mm)</option>
+            </select>
+          </div>
+        </div>
+      </section>
+
+      <!-- ---------- Personal Info ---------- -->
+      <section class="form-card" data-section-panel="personal">
+        <div class="form-card-header"><h2><i class="fa-solid fa-user" aria-hidden="true"></i> Personal Information</h2></div>
+
+        <div class="checkbox-row">
+          <input type="checkbox" id="photoToggle">
+          <label for="photoToggle">Add Passport Photo</label>
+        </div>
+        <div id="photoUploadWrap" class="photo-upload-box hidden" style="margin-bottom:14px;">
+          <div class="photo-preview" id="photoPreviewBox"><span>No photo</span></div>
+          <div class="flex" style="flex-direction:column;gap:8px;">
+            <label class="btn btn-sm" for="photoFileInput" style="cursor:pointer;">
+              <i class="fa-solid fa-camera" aria-hidden="true"></i> Upload Photo
+            </label>
+            <input type="file" id="photoFileInput" accept="image/*" class="sr-only">
+            <button class="btn btn-sm btn-danger" id="removePhotoBtn" type="button">Remove Photo</button>
+            <span class="muted" style="font-size:11px;max-width:220px;">Passport-size box (35×45mm) on the resume. JPG/PNG, cropped automatically to fit.</span>
+          </div>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="fullName">Full Name <span class="req">*</span></label>
+            <input type="text" id="fullName" autocomplete="name" required>
+            <span class="error-msg"><i class="fa-solid fa-triangle-exclamation" aria-hidden="true"></i> Full name is required.</span>
+          </div>
+          <div class="field">
+            <label for="profTitle">Professional Title <span class="opt">(e.g. Civil Engineer)</span></label>
+            <input type="text" id="profTitle" autocomplete="organization-title">
+          </div>
+        </div>
+
+        <div class="field-row cols-3">
+          <div class="field">
+            <label for="phone">Phone <span class="req">*</span></label>
+            <input type="tel" id="phone" autocomplete="tel" required>
+            <span class="error-msg"><i class="fa-solid fa-triangle-exclamation" aria-hidden="true"></i> Enter a valid phone number.</span>
+          </div>
+          <div class="field">
+            <label for="email">Email <span class="req">*</span></label>
+            <input type="email" id="email" autocomplete="email" required>
+            <span class="error-msg"><i class="fa-solid fa-triangle-exclamation" aria-hidden="true"></i> Enter a valid email address.</span>
+          </div>
+          <div class="field">
+            <label for="dob">Date of Birth <span class="opt">(optional)</span></label>
+            <input type="date" id="dob">
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="address">Address</label>
+          <input type="text" id="address" autocomplete="street-address">
+        </div>
+
+        <div class="field-row cols-3">
+          <div class="field">
+            <label for="nationality">Nationality</label>
+            <input type="text" id="nationality">
+          </div>
+          <div class="field">
+            <label for="gender">Gender</label>
+            <select id="gender">
+              <option value="">Prefer not to say</option>
+              <option>Male</option><option>Female</option><option>Other</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="maritalStatus">Marital Status</label>
+            <select id="maritalStatus">
+              <option value="">Not specified</option>
+              <option>Single</option><option>Married</option><option>Other</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="languagesInput">Languages Known <span class="opt">(press Enter to add)</span></label>
+          <div class="chip-input-wrap">
+            <input type="text" id="languagesInput" placeholder="e.g. English, Bengali, Hindi">
+            <button class="btn btn-sm" id="addLanguageBtn" type="button">Add</button>
+          </div>
+          <div class="chips" id="languagesChips"></div>
+        </div>
+
+        <div class="field-row cols-3">
+          <div class="field">
+            <label for="linkedin">LinkedIn URL</label>
+            <input type="url" id="linkedin" placeholder="https://linkedin.com/in/...">
+          </div>
+          <div class="field">
+            <label for="portfolio">Portfolio / Website</label>
+            <input type="url" id="portfolio" placeholder="https://...">
+          </div>
+          <div class="field">
+            <label for="github">GitHub URL</label>
+            <input type="url" id="github" placeholder="https://github.com/...">
+          </div>
+        </div>
+      </section>
+
+      <!-- ---------- Summary ---------- -->
+      <section class="form-card" data-section-panel="summary">
+        <div class="form-card-header"><h2><i class="fa-solid fa-align-left" aria-hidden="true"></i> Profile Summary / Career Objective</h2>
+          <span class="hint" id="summaryCharCount">0 / 600</span>
+        </div>
+        <p class="form-card-desc">2–4 sentences summarizing your experience and goals. Freshers can use "Career Objective" instead.</p>
+        <div class="field">
+          <label for="summaryText">Summary <span class="opt">(optional but recommended)</span></label>
+          <textarea id="summaryText" maxlength="600" rows="5" placeholder="e.g. Detail-oriented mechanical engineer with 3 years of experience in production planning, seeking to contribute technical and leadership skills to a growth-focused manufacturing team."></textarea>
+        </div>
+      </section>
+
+      <!-- ---------- Education ---------- -->
+      <section class="form-card" data-section-panel="education">
+        <div class="form-card-header"><h2><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> Education</h2></div>
+        <div id="educationList"></div>
+        <button class="add-entry-btn" id="addEducationBtn" type="button"><i class="fa-solid fa-plus" aria-hidden="true"></i> Add Education Entry</button>
+      </section>
+
+      <!-- ---------- Experience ---------- -->
+      <section class="form-card" data-section-panel="experience">
+        <div class="form-card-header"><h2><i class="fa-solid fa-briefcase" aria-hidden="true"></i> Work Experience</h2></div>
+        <div id="experienceList"></div>
+        <button class="add-entry-btn" id="addExperienceBtn" type="button"><i class="fa-solid fa-plus" aria-hidden="true"></i> Add Work Experience</button>
+      </section>
+
+      <!-- ---------- Internships ---------- -->
+      <section class="form-card" data-section-panel="internships">
+        <div class="form-card-header"><h2><i class="fa-solid fa-user-clock" aria-hidden="true"></i> Internships</h2></div>
+        <div id="internshipsList"></div>
+        <button class="add-entry-btn" id="addInternshipBtn" type="button"><i class="fa-solid fa-plus" aria-hidden="true"></i> Add Internship</button>
+      </section>
+
+      <!-- ---------- Projects ---------- -->
+      <section class="form-card" data-section-panel="projects">
+        <div class="form-card-header"><h2><i class="fa-solid fa-diagram-project" aria-hidden="true"></i> Projects</h2></div>
+        <div id="projectsList"></div>
+        <button class="add-entry-btn" id="addProjectBtn" type="button"><i class="fa-solid fa-plus" aria-hidden="true"></i> Add Project</button>
+      </section>
+
+      <!-- ---------- Skills ---------- -->
+      <section class="form-card" data-section-panel="skills">
+        <div class="form-card-header"><h2><i class="fa-solid fa-screwdriver-wrench" aria-hidden="true"></i> Skills</h2></div>
+        <div class="field">
+          <label for="techSkillsInput">Technical / Hard Skills <span class="opt">(press Enter to add)</span></label>
+          <div class="chip-input-wrap">
+            <input type="text" id="techSkillsInput" placeholder="e.g. AutoCAD, Excel, Welding, Python">
+            <button class="btn btn-sm" data-add-chip="techSkills" type="button">Add</button>
+          </div>
+          <div class="chips" id="techSkillsChips"></div>
+        </div>
+        <div class="field">
+          <label for="softSkillsInput">Soft Skills <span class="opt">(press Enter to add)</span></label>
+          <div class="chip-input-wrap">
+            <input type="text" id="softSkillsInput" placeholder="e.g. Teamwork, Communication, Leadership">
+            <button class="btn btn-sm" data-add-chip="softSkills" type="button">Add</button>
+          </div>
+          <div class="chips" id="softSkillsChips"></div>
+        </div>
+      </section>
+
+      <!-- ---------- Certifications & Awards ---------- -->
+      <section class="form-card" data-section-panel="certifications">
+        <div class="form-card-header"><h2><i class="fa-solid fa-certificate" aria-hidden="true"></i> Certifications, Licenses &amp; Awards</h2></div>
+        <div id="certificationsList"></div>
+        <button class="add-entry-btn" id="addCertificationBtn" type="button"><i class="fa-solid fa-plus" aria-hidden="true"></i> Add Certification / Award</button>
+      </section>
+
+      <!-- ---------- Volunteering ---------- -->
+      <section class="form-card" data-section-panel="volunteering">
+        <div class="form-card-header"><h2><i class="fa-solid fa-hand-holding-heart" aria-hidden="true"></i> Volunteering</h2></div>
+        <div id="volunteeringList"></div>
+        <button class="add-entry-btn" id="addVolunteeringBtn" type="button"><i class="fa-solid fa-plus" aria-hidden="true"></i> Add Volunteering Entry</button>
+      </section>
+
+      <!-- ---------- References ---------- -->
+      <section class="form-card" data-section-panel="references">
+        <div class="form-card-header"><h2><i class="fa-solid fa-address-card" aria-hidden="true"></i> References</h2></div>
+        <div class="checkbox-row">
+          <input type="checkbox" id="refsOnRequestToggle">
+          <label for="refsOnRequestToggle">Show "References available upon request" instead of listing them</label>
+        </div>
+        <div id="referencesList"></div>
+        <button class="add-entry-btn" id="addReferenceBtn" type="button"><i class="fa-solid fa-plus" aria-hidden="true"></i> Add Reference</button>
+      </section>
+
+      <!-- ---------- Hobbies & Declaration ---------- -->
+      <section class="form-card" data-section-panel="additional">
+        <div class="form-card-header"><h2><i class="fa-solid fa-list" aria-hidden="true"></i> Hobbies &amp; Declaration</h2></div>
+        <div class="field">
+          <label for="hobbiesInput">Hobbies &amp; Interests <span class="opt">(press Enter to add)</span></label>
+          <div class="chip-input-wrap">
+            <input type="text" id="hobbiesInput" placeholder="e.g. Reading, Cricket, Photography">
+            <button class="btn btn-sm" data-add-chip="hobbies" type="button">Add</button>
+          </div>
+          <div class="chips" id="hobbiesChips"></div>
+        </div>
+        <div class="checkbox-row">
+          <input type="checkbox" id="declarationToggle">
+          <label for="declarationToggle">Include a Declaration statement</label>
+        </div>
+        <div id="declarationFields" class="hidden">
+          <div class="field">
+            <label for="declarationText">Declaration Text</label>
+            <textarea id="declarationText" rows="2">I hereby declare that the information provided above is true and correct to the best of my knowledge and belief.</textarea>
+          </div>
+          <div class="field-row cols-3">
+            <div class="field"><label for="declPlace">Place</label><input type="text" id="declPlace"></div>
+            <div class="field"><label for="declDate">Date</label><input type="date" id="declDate"></div>
+            <div class="field"><label for="declSignature">Signature Name</label><input type="text" id="declSignature" placeholder="Typed name as signature"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ---------- AI Assistant ---------- -->
+      <section class="form-card ai-panel" data-section-panel="ai">
+        <div class="form-card-header"><h2><i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i> AI Resume Assistant <span class="opt">(Optional)</span></h2></div>
+        <p class="form-card-desc">
+          Fully optional. ResumeCraft works completely without this. To enable AI help, connect your own
+          <a href="https://openrouter.ai" target="_blank" rel="noopener">OpenRouter</a> API key below. Your key is stored only in your browser
+          (localStorage) and is sent directly from your browser to OpenRouter, never to any ResumeCraft server, because there is none.
+        </p>
+
+        <div class="ai-key-section">
+          <div class="flex gap-8" style="align-items:center;margin-bottom:10px;">
+            <span><span class="status-dot" id="aiStatusDot"></span><strong id="aiStatusText">No API key configured</strong></span>
+          </div>
+          <div class="field">
+            <label for="openrouterKeyInput">OpenRouter API Key</label>
+            <input type="text" id="openrouterKeyInput" placeholder="YOUR_OPENROUTER_API_KEY" autocomplete="off" spellcheck="false">
+          </div>
+          <div class="field">
+            <label for="openrouterModelInput">Model</label>
+            <input type="text" id="openrouterModelInput" value="openrouter/free" autocomplete="off" spellcheck="false">
+          </div>
+          <div class="flex gap-8">
+            <button class="btn btn-primary btn-sm" id="saveAiKeyBtn" type="button"><i class="fa-solid fa-key" aria-hidden="true"></i> Save Key</button>
+            <button class="btn btn-sm btn-danger" id="clearAiKeyBtn" type="button"><i class="fa-solid fa-trash" aria-hidden="true"></i> Clear Key</button>
+          </div>
+        </div>
+
+        <div class="ai-tools-grid">
+          <button class="ai-tool-btn" data-ai-action="improveSummary" type="button">
+            <i class="fa-solid fa-align-left" aria-hidden="true"></i><span class="t">Improve Summary</span><span class="d">Rewrite your profile summary professionally</span>
+          </button>
+          <button class="ai-tool-btn" data-ai-action="generateObjective" type="button">
+            <i class="fa-solid fa-bullseye" aria-hidden="true"></i><span class="t">Generate Objective</span><span class="d">Create a career objective from your details</span>
+          </button>
+          <button class="ai-tool-btn" data-ai-action="rewriteExperience" type="button">
+            <i class="fa-solid fa-briefcase" aria-hidden="true"></i><span class="t">Rewrite Experience</span><span class="d">Make your experience bullet points punchier</span>
+          </button>
+          <button class="ai-tool-btn" data-ai-action="suggestSkills" type="button">
+            <i class="fa-solid fa-screwdriver-wrench" aria-hidden="true"></i><span class="t">Suggest Skills</span><span class="d">Based on your title &amp; experience</span>
+          </button>
+          <button class="ai-tool-btn" data-ai-action="fixGrammar" type="button">
+            <i class="fa-solid fa-spell-check" aria-hidden="true"></i><span class="t">Correct Grammar</span><span class="d">Check summary &amp; experience text</span>
+          </button>
+          <button class="ai-tool-btn" data-ai-action="tailorToJob" type="button">
+            <i class="fa-solid fa-crosshairs" aria-hidden="true"></i><span class="t">Tailor to Job</span><span class="d">Uses the job description below</span>
+          </button>
+          <button class="ai-tool-btn" data-ai-action="generateFull" type="button">
+            <i class="fa-solid fa-file-pen" aria-hidden="true"></i><span class="t">Generate Full Resume Content</span><span class="d">From a free-text description you provide</span>
+          </button>
+        </div>
+
+        <div class="field">
+          <label for="aiPromptField">Prompt sent to AI <span class="opt">(editable)</span></label>
+          <textarea id="aiPromptField" rows="4"></textarea>
+        </div>
+        <button class="btn btn-primary" id="runAiBtn" type="button"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Run AI Assistant</button>
+
+        <div id="aiLoadingIndicator" class="ai-loading hidden"><span class="spinner" aria-hidden="true"></span> Contacting OpenRouter…</div>
+        <div id="aiErrorBox" class="ai-error hidden" role="alert"></div>
+        <div id="aiOutputBox" class="ai-output-box hidden" aria-live="polite"></div>
+        <div class="flex gap-8" id="aiApplyRow" style="margin-top:10px;display:none;">
+          <button class="btn btn-sm" id="aiApplyToSummaryBtn" type="button">Apply to Summary</button>
+          <button class="btn btn-sm" id="aiCopyBtn" type="button">Copy Text</button>
+        </div>
+      </section>
+
+      <!-- ---------- ATS / Keyword Matching ---------- -->
+      <section class="form-card" data-section-panel="ats">
+        <div class="form-card-header"><h2><i class="fa-solid fa-bullseye" aria-hidden="true"></i> ATS Keyword Match <span class="opt">(Optional)</span></h2></div>
+        <p class="form-card-desc">Paste a job description to see which important keywords already appear in your resume.</p>
+        <div class="field">
+          <label for="jobDescInput">Job Description</label>
+          <textarea id="jobDescInput" rows="6" placeholder="Paste the job posting text here..."></textarea>
+        </div>
+        <button class="btn btn-primary btn-sm" id="matchKeywordsBtn" type="button"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i> Match Keywords</button>
+        <div id="keywordResults" style="margin-top:14px;"></div>
+      </section>
+
+      <!-- ---------- Layout / Design ---------- -->
+      <section class="form-card" data-section-panel="layout">
+        <div class="form-card-header"><h2><i class="fa-solid fa-sliders" aria-hidden="true"></i> Layout &amp; Design</h2></div>
+        <div class="settings-grid">
+          <div class="field">
+            <label for="lineSpacingSelect">Line Spacing</label>
+            <select id="lineSpacingSelect">
+              <option value="1.3">Tight</option>
+              <option value="1.5" selected>Normal</option>
+              <option value="1.7">Relaxed</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="sectionOrderHint">Section Visibility</label>
+            <span class="muted" style="font-size:12px;">Toggle sections below; hidden sections are skipped in the preview and export.</span>
+          </div>
+        </div>
+        <div id="sectionVisibilityList" class="field-row" style="flex-wrap:wrap;"></div>
+
+        <div class="form-card-header" style="margin-top:18px;"><h2 style="font-size:14px;"><i class="fa-solid fa-chart-simple" aria-hidden="true"></i> Resume Completeness</h2></div>
+        <div class="completeness-bar-wrap"><div class="completeness-bar-fill" id="mainCompletenessFill" style="width:0%"></div></div>
+        <div class="muted" style="font-size:12.5px;" id="mainCompletenessText">0% complete</div>
+        <ul class="completeness-list" id="completenessChecklist"></ul>
+
+        <div class="form-card-header" style="margin-top:18px;"><h2 style="font-size:14px;"><i class="fa-solid fa-lightbulb" aria-hidden="true"></i> Writing Tips</h2></div>
+        <ul class="completeness-list">
+          <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Start bullet points with action verbs (Managed, Built, Improved, Led).</li>
+          <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Use numbers where possible ("increased sales by 20%").</li>
+          <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Keep a fresher resume to one page.</li>
+          <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Proofread; spelling mistakes are a common rejection reason.</li>
+          <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Match keywords from the job description where truthful.</li>
+        </ul>
+      </section>
+
+    </main>
+
+    <!-- ===================== PREVIEW COLUMN ===================== -->
+    <aside class="preview-col" id="previewCol" aria-label="Live resume preview">
+      <div class="preview-toolbar">
+        <div class="zoom-group">
+          <button class="btn btn-icon btn-sm" id="zoomOutBtn" aria-label="Zoom out"><i class="fa-solid fa-magnifying-glass-minus" aria-hidden="true"></i></button>
+          <span class="zoom-label" id="zoomLabel">75%</span>
+          <button class="btn btn-icon btn-sm" id="zoomInBtn" aria-label="Zoom in"><i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i></button>
+        </div>
+        <div class="page-nav">
+          <button class="btn btn-icon btn-sm" id="prevPageBtn" aria-label="Previous page"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></button>
+          <span id="pageIndicator">Page 1 / 1</span>
+          <button class="btn btn-icon btn-sm" id="nextPageBtn" aria-label="Next page"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></button>
+        </div>
+        <button class="btn btn-sm" id="downloadPdfBtn"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> PDF</button>
+        <button class="btn btn-sm" id="downloadPngBtn"><i class="fa-solid fa-file-image" aria-hidden="true"></i> PNG</button>
+      </div>
+      <div class="page-stack" id="pageStack" style="transform:scale(0.75);transform-origin:top center;">
+        <!-- A4 pages injected by JS -->
+      </div>
+    </aside>
+  </div>
+</div>
+
+<!-- ===================== MODALS ===================== -->
+
+<!-- Welcome / Quick-start Modal -->
+<div class="modal-overlay" id="welcomeModal" role="dialog" aria-modal="true" aria-labelledby="welcomeModalTitle">
+  <div class="modal-box">
+    <div class="modal-head">
+      <h2 id="welcomeModalTitle"><i class="fa-solid fa-hand-sparkles" aria-hidden="true"></i> Welcome to ResumeCraft</h2>
+      <button class="btn btn-icon btn-ghost" id="closeWelcomeBtn" aria-label="Close"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+    </div>
+    <p>Build a professional resume, CV, or biodata - 100% free, no login, no payment, and all your data stays in your browser.</p>
+    <p class="muted" style="font-size:12.5px;">Attending the Tripura Kaushal Mahotsav Job Fair on Dec 18, 2026? Try Quick-Start Mode for a fast one-page fresher resume.</p>
+    <div class="mode-grid">
+      <button class="mode-card" id="qsFairModeBtn" type="button">
+        <i class="fa-solid fa-bolt" aria-hidden="true"></i>
+        <div class="t">Quick-Start (Job Fair)</div>
+        <div class="d">Fast one-page fresher resume for walk-in interviews</div>
+      </button>
+      <button class="mode-card" id="qsFullModeBtn" type="button">
+        <i class="fa-solid fa-pen-ruler" aria-hidden="true"></i>
+        <div class="t">Full Builder</div>
+        <div class="d">All sections, templates, and customization options</div>
+      </button>
+      <button class="mode-card" id="qsSampleModeBtn" type="button">
+        <i class="fa-solid fa-file-circle-plus" aria-hidden="true"></i>
+        <div class="t">Load a Sample Resume</div>
+        <div class="d">See a filled example you can edit</div>
+      </button>
+      <button class="mode-card" id="qsRestoreModeBtn" type="button">
+        <i class="fa-solid fa-clock-rotate-left" aria-hidden="true"></i>
+        <div class="t">Continue Previous Work</div>
+        <div class="d">Restore your last autosaved resume</div>
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- Final Review Modal -->
+<div class="modal-overlay hidden" id="reviewModal" role="dialog" aria-modal="true" aria-labelledby="reviewModalTitle">
+  <div class="modal-box modal-lg">
+    <div class="modal-head">
+      <h2 id="reviewModalTitle"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Review Before You Download</h2>
+      <button class="btn btn-icon btn-ghost" id="closeReviewBtn" aria-label="Close"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+    </div>
+    <div id="reviewChecklist"></div>
+    <p class="muted" style="font-size:12.5px;margin-top:12px;">Tip: Use Print Preview's A4 paper size and "no margins"/"default" setting, and disable headers &amp; footers for the cleanest PDF.</p>
+    <div class="modal-foot">
+      <button class="btn" id="reviewGoFixBtn">Go Back &amp; Edit</button>
+      <button class="btn btn-primary" id="reviewConfirmDownloadBtn"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Confirm &amp; Download PDF</button>
+    </div>
+  </div>
+</div>
+
+<!-- Import confirm modal -->
+<div class="modal-overlay hidden" id="confirmModal" role="dialog" aria-modal="true" aria-labelledby="confirmModalTitle">
+  <div class="modal-box">
+    <div class="modal-head">
+      <h2 id="confirmModalTitle">Are you sure?</h2>
+      <button class="btn btn-icon btn-ghost" id="closeConfirmBtn" aria-label="Close"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+    </div>
+    <p id="confirmModalText">This action cannot be undone.</p>
+    <div class="modal-foot">
+      <button class="btn" id="confirmCancelBtn">Cancel</button>
+      <button class="btn btn-danger" id="confirmOkBtn">Yes, Continue</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast-wrap" id="toastWrap" aria-live="polite"></div>
+
+<!-- print-only container, populated at export time -->
+<div id="printArea" style="display:none;"></div>
+
+<script>
+(function(){
+"use strict";
+
+/* ======================================================
+   STATE
+   ====================================================== */
+var STORAGE_KEY = "resumecraft_data_v1";
+var AI_KEY_STORAGE = "resumecraft_ai_key_v1";
+var AI_MODEL_STORAGE = "resumecraft_ai_model_v1";
+
+function uid(){ return 'id_' + Math.random().toString(36).slice(2,10) + Date.now().toString(36); }
+
+function defaultState(){
+  return {
+    docMode:"resume", template:"classic", fontFamily:"var(--font-ui)", fontSize:"13",
+    pageCount:"1", margin:"16", lineSpacing:"1.5",
+    photoEnabled:false, photoData:"",
+    personal:{fullName:"",profTitle:"",phone:"",email:"",dob:"",address:"",nationality:"",gender:"",maritalStatus:"",
+      languages:[], linkedin:"",portfolio:"",github:""},
+    summary:"",
+    education:[], experience:[], internships:[], projects:[], certifications:[], volunteering:[], references:[],
+    refsOnRequest:false,
+    techSkills:[], softSkills:[], hobbies:[],
+    declarationEnabled:false, declarationText:"I hereby declare that the information provided above is true and correct to the best of my knowledge and belief.",
+    declPlace:"", declDate:"", declSignature:"",
+    sectionVisibility:{ summary:true, education:true, experience:true, internships:true, projects:true,
+      skills:true, certifications:true, volunteering:true, references:true, hobbies:true, declaration:true }
+  };
+}
+
+var state = loadState() || defaultState();
+var zoom = 0.75;
+var currentPage = 1;
+var totalPages = 1;
+
+/* ======================================================
+   STORAGE
+   ====================================================== */
+function saveState(){
+  try{ localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); }
+  catch(e){ console.warn("Autosave failed", e); }
+}
+function loadState(){
+  try{
+    var raw = localStorage.getItem(STORAGE_KEY);
+    if(!raw) return null;
+    var parsed = JSON.parse(raw);
+    var merged = Object.assign({}, defaultState(), parsed);
+    merged.personal = Object.assign({}, defaultState().personal, parsed.personal||{});
+    merged.sectionVisibility = Object.assign({}, defaultState().sectionVisibility, parsed.sectionVisibility||{});
+    return merged;
+  }catch(e){ return null; }
+}
+
+/* ======================================================
+   TOAST
+   ====================================================== */
+function toast(msg, type){
+  var wrap = document.getElementById("toastWrap");
+  var el = document.createElement("div");
+  el.className = "toast" + (type ? " "+type : "");
+  var icon = type==="error" ? "fa-circle-exclamation" : (type==="success" ? "fa-circle-check" : "fa-circle-info");
+  el.innerHTML = '<i class="fa-solid '+icon+'" aria-hidden="true"></i><span></span>';
+  el.querySelector("span").textContent = msg;
+  wrap.appendChild(el);
+  setTimeout(function(){ el.remove(); }, 3200);
+}
+
+/* ======================================================
+   DOM HELPERS
+   ====================================================== */
+function $(sel, ctx){ return (ctx||document).querySelector(sel); }
+function $all(sel, ctx){ return Array.prototype.slice.call((ctx||document).querySelectorAll(sel)); }
+function esc(str){
+  if(str===undefined||str===null) return "";
+  return String(str).replace(/[&<>"']/g, function(c){
+    return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
+  });
+}
+function nl2br(str){ return esc(str).replace(/\n/g,'<br>'); }
+
+/* ======================================================
+   CONFIRM MODAL (generic)
+   ====================================================== */
+function showConfirm(text, onConfirm){
+  $("#confirmModalText").textContent = text;
+  var modal = $("#confirmModal");
+  modal.classList.remove("hidden");
+  var okBtn = $("#confirmOkBtn");
+  function cleanup(){ okBtn.removeEventListener("click", handler); modal.classList.add("hidden"); }
+  function handler(){ cleanup(); onConfirm(); }
+  okBtn.addEventListener("click", handler);
+  $("#confirmCancelBtn").onclick = cleanup;
+  $("#closeConfirmBtn").onclick = cleanup;
+}
+
+/* ======================================================
+   INIT FORM BINDINGS (simple fields)
+   ====================================================== */
+var simpleFieldMap = [
+  ["fullName","personal.fullName"],["profTitle","personal.profTitle"],["phone","personal.phone"],
+  ["email","personal.email"],["dob","personal.dob"],["address","personal.address"],
+  ["nationality","personal.nationality"],["gender","personal.gender"],["maritalStatus","personal.maritalStatus"],
+  ["linkedin","personal.linkedin"],["portfolio","personal.portfolio"],["github","personal.github"],
+  ["summaryText","summary"],
+  ["docModeSelect","docMode"],["tplSelect","template"],["fontFamilySelect","fontFamily"],
+  ["fontSizeSelect","fontSize"],["pageCountSelect","pageCount"],["marginSelect","margin"],
+  ["lineSpacingSelect","lineSpacing"],
+  ["declarationText","declarationText"],["declPlace","declPlace"],["declDate","declDate"],["declSignature","declSignature"]
+];
+
+function getPath(obj, path){
+  return path.split(".").reduce(function(o,k){ return (o||{})[k]; }, obj);
+}
+function setPath(obj, path, val){
+  var parts = path.split(".");
+  var last = parts.pop();
+  var target = parts.reduce(function(o,k){ return o[k]; }, obj);
+  target[last] = val;
+}
+
+function populateSimpleFields(){
+  simpleFieldMap.forEach(function(pair){
+    var el = document.getElementById(pair[0]);
+    if(!el) return;
+    var val = getPath(state, pair[1]);
+    if(val !== undefined && val !== null) el.value = val;
+  });
+  $("#photoToggle").checked = !!state.photoEnabled;
+  $("#refsOnRequestToggle").checked = !!state.refsOnRequest;
+  $("#declarationToggle").checked = !!state.declarationEnabled;
+  togglePhotoUI();
+  toggleDeclarationUI();
+  renderPhotoPreview();
+}
+
+function bindSimpleFields(){
+  simpleFieldMap.forEach(function(pair){
+    var el = document.getElementById(pair[0]);
+    if(!el) return;
+    el.addEventListener("input", function(){
+      setPath(state, pair[1], el.value);
+      validateField(el);
+      onStateChange();
+    });
+    el.addEventListener("change", function(){
+      setPath(state, pair[1], el.value);
+      onStateChange();
+    });
+  });
+
+  $("#summaryText").addEventListener("input", function(){
+    $("#summaryCharCount").textContent = $("#summaryText").value.length + " / 600";
+  });
+
+  $("#photoToggle").addEventListener("change", function(){
+    state.photoEnabled = $("#photoToggle").checked;
+    togglePhotoUI();
+    onStateChange();
+  });
+  $("#refsOnRequestToggle").addEventListener("change", function(){
+    state.refsOnRequest = $("#refsOnRequestToggle").checked;
+    onStateChange();
+  });
+  $("#declarationToggle").addEventListener("change", function(){
+    state.declarationEnabled = $("#declarationToggle").checked;
+    toggleDeclarationUI();
+    onStateChange();
+  });
+}
+
+function togglePhotoUI(){
+  $("#photoUploadWrap").classList.toggle("hidden", !state.photoEnabled);
+}
+function toggleDeclarationUI(){
+  $("#declarationFields").classList.toggle("hidden", !state.declarationEnabled);
+}
+
+/* Field validation (basic, accessible) */
+function validateField(el){
+  var field = el.closest(".field");
+  if(!field) return true;
+  var valid = true;
+  if(el.hasAttribute("required") && !el.value.trim()) valid = false;
+  if(el.id === "email" && el.value.trim()){
+    valid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(el.value.trim());
+  }
+  if(el.id === "phone" && el.value.trim()){
+    valid = /^[0-9+\-\s()]{7,20}$/.test(el.value.trim());
+  }
+  field.classList.toggle("has-error", !valid);
+  el.setAttribute("aria-invalid", valid ? "false" : "true");
+  return valid;
+}
+
+/* ======================================================
+   PHOTO UPLOAD
+   ====================================================== */
+$("#photoFileInput") && $("#photoFileInput").addEventListener("change", function(e){
+  var file = e.target.files[0];
+  if(!file) return;
+  if(!file.type.startsWith("image/")){ toast("Please choose an image file.", "error"); return; }
+  var reader = new FileReader();
+  reader.onload = function(ev){
+    // draw to canvas to normalize/crop to passport ratio (35:45)
+    var img = new Image();
+    img.onload = function(){
+      var targetRatio = 35/45;
+      var srcRatio = img.width/img.height;
+      var sx,sy,sw,sh;
+      if(srcRatio > targetRatio){ sh = img.height; sw = sh*targetRatio; sx=(img.width-sw)/2; sy=0; }
+      else { sw = img.width; sh = sw/targetRatio; sx=0; sy=(img.height-sh)/2; }
+      var canvas = document.createElement("canvas");
+      canvas.width = 350; canvas.height = 450;
+      var ctx = canvas.getContext("2d");
+      ctx.drawImage(img, sx, sy, sw, sh, 0, 0, canvas.width, canvas.height);
+      state.photoData = canvas.toDataURL("image/jpeg", 0.9);
+      renderPhotoPreview();
+      onStateChange();
+    };
+    img.src = ev.target.result;
+  };
+  reader.readAsDataURL(file);
+});
+$("#removePhotoBtn") && $("#removePhotoBtn").addEventListener("click", function(){
+  state.photoData = "";
+  $("#photoFileInput").value = "";
+  renderPhotoPreview();
+  onStateChange();
+});
+function renderPhotoPreview(){
+  var box = $("#photoPreviewBox");
+  if(state.photoData){ box.innerHTML = '<img src="'+state.photoData+'" alt="Uploaded passport photo preview">'; }
+  else { box.innerHTML = '<span>No photo</span>'; }
+}
+
+/* ======================================================
+   CHIP FIELDS (languages, skills, hobbies)
+   ====================================================== */
+function setupChipField(inputId, addBtnSelector, chipsContainerId, statePath){
+  var input = document.getElementById(inputId);
+  var container = document.getElementById(chipsContainerId);
+  function addChip(){
+    var val = input.value.trim();
+    if(!val) return;
+    var arr = getPath(state, statePath);
+    if(arr.indexOf(val) === -1) arr.push(val);
+    input.value = "";
+    renderChips();
+    onStateChange();
+  }
+  function renderChips(){
+    var arr = getPath(state, statePath);
+    container.innerHTML = "";
+    arr.forEach(function(item, idx){
+      var chip = document.createElement("span");
+      chip.className = "chip";
+      chip.innerHTML = '<span></span><button type="button" aria-label="Remove '+esc(item)+'"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>';
+      chip.querySelector("span").textContent = item;
+      chip.querySelector("button").addEventListener("click", function(){
+        arr.splice(idx,1); renderChips(); onStateChange();
+      });
+      container.appendChild(chip);
+    });
+  }
+  input.addEventListener("keydown", function(e){
+    if(e.key === "Enter"){ e.preventDefault(); addChip(); }
+  });
+  if(addBtnSelector){
+    var btns = typeof addBtnSelector === "string" ? $all(addBtnSelector) : [addBtnSelector];
+    btns.forEach(function(b){ b.addEventListener("click", addChip); });
+  }
+  renderChips();
+  return renderChips;
+}
+
+var chipRenderers = {};
+function initChipFields(){
+  chipRenderers.languages = setupChipField("languagesInput", "#addLanguageBtn", "languagesChips", "personal.languages");
+  chipRenderers.techSkills = setupChipField("techSkillsInput", '[data-add-chip="techSkills"]', "techSkillsChips", "techSkills");
+  chipRenderers.softSkills = setupChipField("softSkillsInput", '[data-add-chip="softSkills"]', "softSkillsChips", "softSkills");
+  chipRenderers.hobbies = setupChipField("hobbiesInput", '[data-add-chip="hobbies"]', "hobbiesChips", "hobbies");
+}
+function rerenderAllChips(){ Object.keys(chipRenderers).forEach(function(k){ chipRenderers[k](); }); }
+
+/* ======================================================
+   REPEATABLE ENTRY SECTIONS
+   ====================================================== */
+var entryConfigs = {
+  education:{
+    listId:"educationList", stateKey:"education", addBtnId:"addEducationBtn", badge:"badge-education",
+    title:function(e){ return e.degree || "New Education Entry"; },
+    fields:[
+      {k:"degree", label:"Degree / Qualification", type:"text", placeholder:"e.g. B.Tech in Mechanical Engineering"},
+      {k:"institute", label:"School / College / University", type:"text"},
+      {k:"startYear", label:"Start Year", type:"text", half:true},
+      {k:"endYear", label:"Passing Year", type:"text", half:true},
+      {k:"grade", label:"Grade / Marks / CGPA", type:"text", half:true},
+      {k:"location", label:"Location", type:"text", half:true}
+    ]
+  },
+  experience:{
+    listId:"experienceList", stateKey:"experience", addBtnId:"addExperienceBtn", badge:"badge-experience",
+    title:function(e){ return [e.jobTitle,e.company].filter(Boolean).join(" @ ") || "New Experience Entry"; },
+    fields:[
+      {k:"jobTitle", label:"Job Title", type:"text", half:true},
+      {k:"company", label:"Company", type:"text", half:true},
+      {k:"startDate", label:"Start Date", type:"text", half:true, placeholder:"e.g. Jan 2022"},
+      {k:"endDate", label:"End Date", type:"text", half:true, placeholder:"e.g. Present"},
+      {k:"location", label:"Location", type:"text", half:true},
+      {k:"current", label:"Currently working here", type:"checkbox", half:true},
+      {k:"description", label:"Responsibilities &amp; Achievements (one per line)", type:"textarea", placeholder:"Managed a team of 5...\nIncreased output by 15%..."}
+    ]
+  },
+  internships:{
+    listId:"internshipsList", stateKey:"internships", addBtnId:"addInternshipBtn", badge:"badge-internships",
+    title:function(e){ return [e.role,e.org].filter(Boolean).join(" @ ") || "New Internship"; },
+    fields:[
+      {k:"role", label:"Role", type:"text", half:true},
+      {k:"org", label:"Organization", type:"text", half:true},
+      {k:"duration", label:"Duration", type:"text", half:true, placeholder:"e.g. 3 months (Jun–Aug 2025)"},
+      {k:"location", label:"Location", type:"text", half:true},
+      {k:"description", label:"Key Contributions", type:"textarea"}
+    ]
+  },
+  projects:{
+    listId:"projectsList", stateKey:"projects", addBtnId:"addProjectBtn", badge:"badge-projects",
+    title:function(e){ return e.name || "New Project"; },
+    fields:[
+      {k:"name", label:"Project Name", type:"text", half:true},
+      {k:"link", label:"Project Link (optional)", type:"text", half:true, placeholder:"https://..."},
+      {k:"techUsed", label:"Technologies / Tools Used", type:"text"},
+      {k:"description", label:"Description", type:"textarea"}
+    ]
+  },
+  certifications:{
+    listId:"certificationsList", stateKey:"certifications", addBtnId:"addCertificationBtn", badge:"badge-certifications",
+    title:function(e){ return e.name || "New Certification / Award"; },
+    fields:[
+      {k:"name", label:"Title", type:"text", half:true, placeholder:"e.g. Certified ITI Electrician / Best Employee Award"},
+      {k:"issuer", label:"Issued By", type:"text", half:true},
+      {k:"year", label:"Year", type:"text", half:true},
+      {k:"type", label:"Type", type:"select", half:true, options:["Certification","License","Award"]}
+    ]
+  },
+  volunteering:{
+    listId:"volunteeringList", stateKey:"volunteering", addBtnId:"addVolunteeringBtn", badge:"badge-volunteering",
+    title:function(e){ return [e.role,e.org].filter(Boolean).join(" @ ") || "New Volunteering Entry"; },
+    fields:[
+      {k:"role", label:"Role", type:"text", half:true},
+      {k:"org", label:"Organization", type:"text", half:true},
+      {k:"duration", label:"Duration", type:"text", half:true},
+      {k:"description", label:"Description", type:"textarea"}
+    ]
+  },
+  references:{
+    listId:"referencesList", stateKey:"references", addBtnId:"addReferenceBtn", badge:"badge-references",
+    title:function(e){ return e.name || "New Reference"; },
+    fields:[
+      {k:"name", label:"Full Name", type:"text", half:true},
+      {k:"position", label:"Position / Relation", type:"text", half:true},
+      {k:"company", label:"Company / Organization", type:"text", half:true},
+      {k:"contact", label:"Phone / Email", type:"text", half:true}
+    ]
+  }
+};
+
+function renderEntryList(key){
+  var cfg = entryConfigs[key];
+  var list = state[cfg.stateKey];
+  var container = document.getElementById(cfg.listId);
+  container.innerHTML = "";
+  list.forEach(function(entry, idx){
+    container.appendChild(buildEntryBlock(key, entry, idx));
+  });
+  var badge = document.getElementById(cfg.badge);
+  if(badge){ badge.textContent = list.length; badge.classList.toggle("ok", list.length>0); }
+}
+
+function buildEntryBlock(key, entry, idx){
+  var cfg = entryConfigs[key];
+  var block = document.createElement("div");
+  block.className = "entry-block";
+  block.draggable = true;
+  block.dataset.idx = idx;
+
+  var head = document.createElement("div");
+  head.className = "entry-block-head";
+  head.innerHTML =
+    '<span class="drag-handle" aria-hidden="true" title="Drag to reorder"><i class="fa-solid fa-grip-vertical"></i></span>'+
+    '<span class="entry-title"></span>'+
+    '<div class="entry-actions">'+
+      '<button type="button" class="move-up-btn" aria-label="Move up"><i class="fa-solid fa-arrow-up"></i></button>'+
+      '<button type="button" class="move-down-btn" aria-label="Move down"><i class="fa-solid fa-arrow-down"></i></button>'+
+      '<button type="button" class="remove-btn" aria-label="Delete entry"><i class="fa-solid fa-trash"></i></button>'+
+    '</div>';
+  head.querySelector(".entry-title").textContent = cfg.title(entry);
+  block.appendChild(head);
+
+  var fieldsWrap = document.createElement("div");
+  fieldsWrap.className = "field-row";
+  cfg.fields.forEach(function(f){
+    var fieldEl = document.createElement("div");
+    fieldEl.className = "field";
+    if(!f.half) fieldEl.style.gridColumn = "1 / -1";
+    var fid = key+"_"+idx+"_"+f.k;
+    var labelHtml = '<label for="'+fid+'">'+f.label+'</label>';
+
+    if(f.type === "textarea"){
+      fieldEl.innerHTML = labelHtml + '<textarea id="'+fid+'" rows="3"'+(f.placeholder?' placeholder="'+esc(f.placeholder)+'"':'')+'></textarea>';
+      fieldEl.querySelector("textarea").value = entry[f.k] || "";
+    } else if(f.type === "select"){
+      var opts = f.options.map(function(o){ return '<option value="'+esc(o)+'">'+esc(o)+'</option>'; }).join("");
+      fieldEl.innerHTML = labelHtml + '<select id="'+fid+'">'+opts+'</select>';
+      fieldEl.querySelector("select").value = entry[f.k] || f.options[0];
+    } else if(f.type === "checkbox"){
+      fieldEl.innerHTML = '<label style="display:flex;align-items:center;gap:8px;cursor:pointer;" for="'+fid+'"><input type="checkbox" id="'+fid+'" style="width:16px;height:16px;"> '+f.label+'</label>';
+      fieldEl.querySelector("input").checked = !!entry[f.k];
+    } else {
+      fieldEl.innerHTML = labelHtml + '<input type="text" id="'+fid+'"'+(f.placeholder?' placeholder="'+esc(f.placeholder)+'"':'')+'>';
+      fieldEl.querySelector("input").value = entry[f.k] || "";
+    }
+
+    var inputEl = fieldEl.querySelector("input,textarea,select");
+    inputEl.addEventListener("input", function(){
+      entry[f.k] = f.type === "checkbox" ? inputEl.checked : inputEl.value;
+      head.querySelector(".entry-title").textContent = cfg.title(entry);
+      onStateChange();
+    });
+    inputEl.addEventListener("change", function(){
+      entry[f.k] = f.type === "checkbox" ? inputEl.checked : inputEl.value;
+      onStateChange();
+    });
+    fieldsWrap.appendChild(fieldEl);
+  });
+  block.appendChild(fieldsWrap);
+
+  head.querySelector(".remove-btn").addEventListener("click", function(){
+    showConfirm("Delete this entry? This cannot be undone.", function(){
+      var list = state[cfg.stateKey];
+      var i = list.indexOf(entry);
+      if(i>-1) list.splice(i,1);
+      renderEntryList(key);
+      onStateChange();
+      toast("Entry deleted.");
+    });
+  });
+  head.querySelector(".move-up-btn").addEventListener("click", function(){
+    var list = state[cfg.stateKey]; var i = list.indexOf(entry);
+    if(i>0){ list.splice(i,1); list.splice(i-1,0,entry); renderEntryList(key); onStateChange(); }
+  });
+  head.querySelector(".move-down-btn").addEventListener("click", function(){
+    var list = state[cfg.stateKey]; var i = list.indexOf(entry);
+    if(i<list.length-1){ list.splice(i,1); list.splice(i+1,0,entry); renderEntryList(key); onStateChange(); }
+  });
+
+  // drag & drop reorder
+  block.addEventListener("dragstart", function(){ block.classList.add("dragging"); });
+  block.addEventListener("dragend", function(){ block.classList.remove("dragging"); });
+  block.addEventListener("dragover", function(e){ e.preventDefault(); block.classList.add("drag-over"); });
+  block.addEventListener("dragleave", function(){ block.classList.remove("drag-over"); });
+  block.addEventListener("drop", function(e){
+    e.preventDefault(); block.classList.remove("drag-over");
+    var container = block.parentElement;
+    var dragging = container.querySelector(".dragging");
+    if(!dragging || dragging === block) return;
+    var list = state[cfg.stateKey];
+    var fromIdx = parseInt(dragging.dataset.idx,10);
+    var toIdx = parseInt(block.dataset.idx,10);
+    var item = list[fromIdx];
+    list.splice(fromIdx,1);
+    list.splice(toIdx,0,item);
+    renderEntryList(key);
+    onStateChange();
+  });
+
+  return block;
+}
+
+function initEntrySections(){
+  Object.keys(entryConfigs).forEach(function(key){
+    var cfg = entryConfigs[key];
+    document.getElementById(cfg.addBtnId).addEventListener("click", function(){
+      state[cfg.stateKey].push({});
+      renderEntryList(key);
+      onStateChange();
+      var blocks = document.getElementById(cfg.listId).children;
+      if(blocks.length){ blocks[blocks.length-1].scrollIntoView({behavior:"smooth", block:"center"}); }
+    });
+    renderEntryList(key);
+  });
+}
+
+/* ======================================================
+   SECTION VISIBILITY TOGGLES
+   ====================================================== */
+var visibilityLabels = {
+  summary:"Summary", education:"Education", experience:"Work Experience", internships:"Internships",
+  projects:"Projects", skills:"Skills", certifications:"Certifications & Awards",
+  volunteering:"Volunteering", references:"References", hobbies:"Hobbies", declaration:"Declaration"
+};
+function renderSectionVisibilityList(){
+  var container = $("#sectionVisibilityList");
+  container.innerHTML = "";
+  Object.keys(visibilityLabels).forEach(function(key){
+    var wrap = document.createElement("div");
+    wrap.className = "checkbox-row";
+    wrap.style.margin = "4px 16px 4px 0";
+    var cid = "vis_"+key;
+    wrap.innerHTML = '<input type="checkbox" id="'+cid+'"><label for="'+cid+'">'+visibilityLabels[key]+'</label>';
+    var cb = wrap.querySelector("input");
+    cb.checked = state.sectionVisibility[key] !== false;
+    cb.addEventListener("change", function(){
+      state.sectionVisibility[key] = cb.checked;
+      onStateChange();
+    });
+    container.appendChild(wrap);
+  });
+}
+
+/* ======================================================
+   SIDEBAR NAV / PANEL SCROLL
+   ====================================================== */
+function initSidebarNav(){
+  $all(".nav-item").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      $all(".nav-item").forEach(function(b){ b.classList.remove("active"); });
+      btn.classList.add("active");
+      var panel = document.querySelector('[data-section-panel="'+btn.dataset.panel+'"]');
+      if(panel){ panel.scrollIntoView({behavior:"smooth", block:"start"}); }
+      if(window.innerWidth <= 980){ closeSidebar(); }
+    });
+  });
+}
+function openSidebar(){ $("#sidebar").classList.add("open"); $("#hamburgerBtn").setAttribute("aria-expanded","true"); }
+function closeSidebar(){ $("#sidebar").classList.remove("open"); $("#hamburgerBtn").setAttribute("aria-expanded","false"); }
+$("#hamburgerBtn").addEventListener("click", function(){
+  $("#sidebar").classList.contains("open") ? closeSidebar() : openSidebar();
+});
+
+/* Mobile editor/preview toggle */
+$("#toggleEditorBtn").addEventListener("click", function(){
+  $("#editorCol").classList.remove("hide-mobile");
+  $("#previewCol").classList.add("hide-mobile");
+  $("#toggleEditorBtn").classList.add("active"); $("#toggleEditorBtn").setAttribute("aria-selected","true");
+  $("#togglePreviewBtn").classList.remove("active"); $("#togglePreviewBtn").setAttribute("aria-selected","false");
+});
+$("#togglePreviewBtn").addEventListener("click", function(){
+  $("#previewCol").classList.remove("hide-mobile");
+  $("#editorCol").classList.add("hide-mobile");
+  $("#togglePreviewBtn").classList.add("active"); $("#togglePreviewBtn").setAttribute("aria-selected","true");
+  $("#toggleEditorBtn").classList.remove("active"); $("#toggleEditorBtn").setAttribute("aria-selected","false");
+});
+function applyMobileDefault(){
+  if(window.innerWidth <= 980){
+    $("#previewCol").classList.add("hide-mobile");
+  } else {
+    $("#editorCol").classList.remove("hide-mobile");
+    $("#previewCol").classList.remove("hide-mobile");
+  }
+}
+window.addEventListener("resize", applyMobileDefault);
+
+/* ======================================================
+   RESUME RENDERING (A4 PREVIEW)
+   ====================================================== */
+function sectionVisible(key){ return state.sectionVisibility[key] !== false; }
+
+function buildResumeInnerHTML(){
+  var p = state.personal;
+  var showPhoto = state.photoEnabled;
+
+  var contactBits = [];
+  if(p.phone) contactBits.push('<span><i class="fa-solid fa-phone" aria-hidden="true"></i> '+esc(p.phone)+'</span>');
+  if(p.email) contactBits.push('<span><i class="fa-solid fa-envelope" aria-hidden="true"></i> '+esc(p.email)+'</span>');
+  if(p.address) contactBits.push('<span><i class="fa-solid fa-location-dot" aria-hidden="true"></i> '+esc(p.address)+'</span>');
+  if(p.linkedin) contactBits.push('<span><i class="fa-brands fa-linkedin" aria-hidden="true"></i> <a href="'+esc(p.linkedin)+'" target="_blank" rel="noopener">LinkedIn</a></span>');
+  if(p.github) contactBits.push('<span><i class="fa-brands fa-github" aria-hidden="true"></i> <a href="'+esc(p.github)+'" target="_blank" rel="noopener">GitHub</a></span>');
+  if(p.portfolio) contactBits.push('<span><i class="fa-solid fa-globe" aria-hidden="true"></i> <a href="'+esc(p.portfolio)+'" target="_blank" rel="noopener">Portfolio</a></span>');
+
+  var biodataBits = [];
+  if(state.docMode === "biodata"){
+    if(p.dob) biodataBits.push("DOB: "+esc(p.dob));
+    if(p.gender) biodataBits.push("Gender: "+esc(p.gender));
+    if(p.maritalStatus) biodataBits.push("Marital Status: "+esc(p.maritalStatus));
+    if(p.nationality) biodataBits.push("Nationality: "+esc(p.nationality));
+  }
+
+  var photoHtml = "";
+  if(showPhoto){
+    photoHtml = state.photoData
+      ? '<img class="r-photo" src="'+state.photoData+'" alt="Candidate photo">'
+      : '<div class="r-photo-placeholder" aria-label="Passport photo placeholder">Passport<br>Photo<br>35×45mm</div>';
+  }
+
+  var html = '<div class="r-header">'+
+    '<div class="r-header-text">'+
+      '<h1 class="r-name">'+esc(p.fullName || "Your Name")+'</h1>'+
+      (p.profTitle ? '<p class="r-title">'+esc(p.profTitle)+'</p>' : '')+
+      '<div class="r-contact">'+contactBits.join("")+'</div>'+
+      (biodataBits.length ? '<div class="r-contact">'+biodataBits.map(esc).join(" &nbsp;|&nbsp; ")+'</div>' : '')+
+    '</div>'+
+    photoHtml+
+  '</div>';
+
+  // Summary
+  if(sectionVisible("summary") && state.summary.trim()){
+    var label = (state.docMode === "fresher") ? "Career Objective" : "Profile Summary";
+    html += '<section class="r-section"><h2 class="r-sec-title">'+label+'</h2><p class="r-item-desc">'+nl2br(state.summary)+'</p></section>';
+  }
+
+  // Education
+  if(sectionVisible("education") && state.education.length){
+    html += '<section class="r-section"><h2 class="r-sec-title">Education</h2>';
+    state.education.forEach(function(e){
+      html += '<div class="r-item">'+
+        '<div class="r-item-top"><span>'+esc(e.degree||"Degree")+'</span><span>'+esc(e.endYear||"")+'</span></div>'+
+        '<div class="r-item-sub"><span>'+esc(e.institute||"")+(e.location?", "+esc(e.location):"")+'</span><span>'+esc(e.grade?("Grade: "+e.grade):"")+'</span></div>'+
+      '</div>';
+    });
+    html += '</section>';
+  }
+
+  // Experience
+  if(sectionVisible("experience") && state.experience.length){
+    html += '<section class="r-section"><h2 class="r-sec-title">Work Experience</h2>';
+    state.experience.forEach(function(e){
+      var dateRange = [e.startDate, (e.current?"Present":e.endDate)].filter(Boolean).join(" – ");
+      html += '<div class="r-item">'+
+        '<div class="r-item-top"><span>'+esc(e.jobTitle||"Role")+'</span><span>'+esc(dateRange)+'</span></div>'+
+        '<div class="r-item-sub"><span>'+esc(e.company||"")+(e.location?", "+esc(e.location):"")+'</span></div>';
+      if(e.description){
+        var lines = e.description.split("\n").filter(function(l){return l.trim();});
+        if(lines.length > 1){
+          html += '<ul class="r-bullets">'+lines.map(function(l){ return '<li>'+esc(l.replace(/^[-•]\s*/,""))+'</li>'; }).join("")+'</ul>';
+        } else {
+          html += '<p class="r-item-desc">'+nl2br(e.description)+'</p>';
+        }
+      }
+      html += '</div>';
+    });
+    html += '</section>';
+  }
+
+  // Internships
+  if(sectionVisible("internships") && state.internships.length){
+    html += '<section class="r-section"><h2 class="r-sec-title">Internships</h2>';
+    state.internships.forEach(function(e){
+      html += '<div class="r-item">'+
+        '<div class="r-item-top"><span>'+esc(e.role||"Role")+'</span><span>'+esc(e.duration||"")+'</span></div>'+
+        '<div class="r-item-sub"><span>'+esc(e.org||"")+(e.location?", "+esc(e.location):"")+'</span></div>'+
+        (e.description ? '<p class="r-item-desc">'+nl2br(e.description)+'</p>' : '')+
+      '</div>';
+    });
+    html += '</section>';
+  }
+
+  // Projects
+  if(sectionVisible("projects") && state.projects.length){
+    html += '<section class="r-section"><h2 class="r-sec-title">Projects</h2>';
+    state.projects.forEach(function(e){
+      html += '<div class="r-item">'+
+        '<div class="r-item-top"><span>'+esc(e.name||"Project")+'</span><span>'+(e.link?'<a href="'+esc(e.link)+'" target="_blank" rel="noopener">Link</a>':'')+'</span></div>'+
+        (e.techUsed ? '<div class="r-item-sub"><span>'+esc(e.techUsed)+'</span></div>' : '')+
+        (e.description ? '<p class="r-item-desc">'+nl2br(e.description)+'</p>' : '')+
+      '</div>';
+    });
+    html += '</section>';
+  }
+
+  // Skills
+  if(sectionVisible("skills") && (state.techSkills.length || state.softSkills.length)){
+    html += '<section class="r-section"><h2 class="r-sec-title">Skills</h2><div class="r-two-col">';
+    if(state.techSkills.length){
+      html += '<div><strong style="font-size:11.5px;">Technical</strong><div class="r-skills-grid" style="margin-top:5px;">'+
+        state.techSkills.map(function(s){ return '<span class="r-skill-chip">'+esc(s)+'</span>'; }).join("")+'</div></div>';
+    }
+    if(state.softSkills.length){
+      html += '<div><strong style="font-size:11.5px;">Soft Skills</strong><div class="r-skills-grid" style="margin-top:5px;">'+
+        state.softSkills.map(function(s){ return '<span class="r-skill-chip">'+esc(s)+'</span>'; }).join("")+'</div></div>';
+    }
+    html += '</div></section>';
+  }
+
+  // Certifications
+  if(sectionVisible("certifications") && state.certifications.length){
+    html += '<section class="r-section"><h2 class="r-sec-title">Certifications, Licenses &amp; Awards</h2>';
+    state.certifications.forEach(function(e){
+      html += '<div class="r-item"><div class="r-item-top"><span>'+esc(e.name||"")+' <span style="font-weight:400;color:#555;">('+esc(e.type||"Certification")+')</span></span><span>'+esc(e.year||"")+'</span></div>'+
+        (e.issuer ? '<div class="r-item-sub"><span>'+esc(e.issuer)+'</span></div>' : '')+'</div>';
+    });
+    html += '</section>';
+  }
+
+  // Volunteering
+  if(sectionVisible("volunteering") && state.volunteering.length){
+    html += '<section class="r-section"><h2 class="r-sec-title">Volunteering</h2>';
+    state.volunteering.forEach(function(e){
+      html += '<div class="r-item"><div class="r-item-top"><span>'+esc(e.role||"")+'</span><span>'+esc(e.duration||"")+'</span></div>'+
+        '<div class="r-item-sub"><span>'+esc(e.org||"")+'</span></div>'+
+        (e.description ? '<p class="r-item-desc">'+nl2br(e.description)+'</p>' : '')+'</div>';
+    });
+    html += '</section>';
+  }
+
+  // References
+  if(sectionVisible("references")){
+    if(state.refsOnRequest){
+      html += '<section class="r-section"><h2 class="r-sec-title">References</h2><p class="r-item-desc">Available upon request.</p></section>';
+    } else if(state.references.length){
+      html += '<section class="r-section"><h2 class="r-sec-title">References</h2>';
+      state.references.forEach(function(e){
+        html += '<div class="r-item"><div class="r-item-top"><span>'+esc(e.name||"")+'</span><span>'+esc(e.contact||"")+'</span></div>'+
+          '<div class="r-item-sub"><span>'+esc(e.position||"")+(e.company?", "+esc(e.company):"")+'</span></div></div>';
+      });
+      html += '</section>';
+    }
+  }
+
+  // Hobbies
+  if(sectionVisible("hobbies") && state.hobbies.length){
+    html += '<section class="r-section"><h2 class="r-sec-title">Hobbies &amp; Interests</h2><div class="r-skills-grid">'+
+      state.hobbies.map(function(h){ return '<span class="r-skill-chip">'+esc(h)+'</span>'; }).join("")+'</div></section>';
+  }
+
+  // Declaration
+  if(sectionVisible("declaration") && state.declarationEnabled){
+    html += '<section class="r-section"><h2 class="r-sec-title">Declaration</h2>'+
+      '<p class="r-item-desc">'+nl2br(state.declarationText)+'</p>'+
+      '<div class="r-declaration"><span>Place: '+esc(state.declPlace||"____________")+'<br>Date: '+esc(state.declDate||"____________")+'</span>'+
+      '<span class="r-signature-line">'+esc(state.declSignature||"Signature")+'</span></div>'+
+      '</section>';
+  }
+
+  return html;
+}
+
+function renderPreview(){
+  var stack = $("#pageStack");
+  var content = buildResumeInnerHTML();
+  var tplClass = "tpl-"+state.template;
+  var pageLimit = parseInt(state.pageCount,10); // 0 = unlimited
+
+  // Render single off-screen measuring instance first to compute pages
+  stack.innerHTML = "";
+  var measurePage = createPageEl(content, tplClass, true);
+  stack.appendChild(measurePage);
+  var innerEl = measurePage.querySelector(".resume-doc");
+  var pageContentHeight = measurePage.clientHeight - (parseInt(state.margin,10)*2*3.7795); // mm to px approx
+  var neededPages = 1;
+  if(innerEl.scrollHeight > pageContentHeight + 4){
+    neededPages = Math.ceil(innerEl.scrollHeight / pageContentHeight);
+  }
+  stack.innerHTML = "";
+
+  if(pageLimit > 0){
+    totalPages = pageLimit;
+  } else {
+    totalPages = Math.max(1, neededPages);
+  }
+  if(currentPage > totalPages) currentPage = totalPages;
+
+  for(var i=1;i<=totalPages;i++){
+    var pageEl = createPageEl(content, tplClass, false);
+    pageEl.id = "a4page_"+i;
+    if(i !== currentPage) pageEl.classList.add("page-inactive");
+    stack.appendChild(pageEl);
+  }
+
+  $("#pageIndicator").textContent = "Page "+currentPage+" / "+totalPages;
+  $("#prevPageBtn").disabled = currentPage<=1;
+  $("#nextPageBtn").disabled = currentPage>=totalPages;
+  updateZoom();
+  updateCompleteness();
+}
+
+function createPageEl(contentHtml, tplClass, measuring){
+  var page = document.createElement("div");
+  page.className = "a4-page "+tplClass;
+  page.style.padding = state.margin+"mm";
+  if(measuring){ page.style.position="absolute"; page.style.visibility="hidden"; page.style.pointerEvents="none"; }
+  var doc = document.createElement("div");
+  doc.className = "resume-doc";
+  doc.style.fontFamily = state.fontFamily;
+  doc.style.fontSize = state.fontSize+"px";
+  doc.style.lineHeight = state.lineSpacing;
+  doc.innerHTML = contentHtml;
+  page.appendChild(doc);
+  return page;
+}
+
+function updateZoom(){
+  $("#pageStack").style.transform = "scale("+zoom+")";
+  $("#zoomLabel").textContent = Math.round(zoom*100)+"%";
+  $("#zoomInBtn").disabled = zoom>=1.5;
+  $("#zoomOutBtn").disabled = zoom<=0.3;
+}
+$("#zoomInBtn").addEventListener("click", function(){ zoom = Math.min(1.5, zoom+0.1); updateZoom(); });
+$("#zoomOutBtn").addEventListener("click", function(){ zoom = Math.max(0.3, zoom-0.1); updateZoom(); });
+$("#prevPageBtn").addEventListener("click", function(){ if(currentPage>1){ currentPage--; refreshPageVisibility(); } });
+$("#nextPageBtn").addEventListener("click", function(){ if(currentPage<totalPages){ currentPage++; refreshPageVisibility(); } });
+function refreshPageVisibility(){
+  $all(".a4-page").forEach(function(p,i){ p.classList.toggle("page-inactive", (i+1)!==currentPage); });
+  $("#pageIndicator").textContent = "Page "+currentPage+" / "+totalPages;
+  $("#prevPageBtn").disabled = currentPage<=1;
+  $("#nextPageBtn").disabled = currentPage>=totalPages;
+}
+
+/* ======================================================
+   COMPLETENESS INDICATOR
+   ====================================================== */
+function updateCompleteness(){
+  var checks = [
+    {label:"Full Name", ok: !!state.personal.fullName.trim()},
+    {label:"Contact Info (phone & email)", ok: !!(state.personal.phone.trim() && state.personal.email.trim())},
+    {label:"Profile Summary / Objective", ok: !!state.summary.trim()},
+    {label:"At least 1 Education Entry", ok: state.education.length>0},
+    {label:"At least 1 Experience / Internship / Project", ok: (state.experience.length+state.internships.length+state.projects.length)>0},
+    {label:"Skills Added", ok: (state.techSkills.length+state.softSkills.length)>0}
+  ];
+  var done = checks.filter(function(c){return c.ok;}).length;
+  var pct = Math.round((done/checks.length)*100);
+
+  [$("#mainCompletenessFill"),$("#sidebarCompletenessFill")].forEach(function(el){ el.style.width = pct+"%"; });
+  [$("#mainCompletenessText"),$("#sidebarCompletenessText")].forEach(function(el){ el.textContent = pct+"% complete"; });
+
+  var list = $("#completenessChecklist");
+  list.innerHTML = "";
+  checks.forEach(function(c){
+    var li = document.createElement("li");
+    li.innerHTML = '<i class="fa-solid '+(c.ok?'fa-circle-check':'fa-circle-xmark')+'" aria-hidden="true"></i> '+esc(c.label);
+    list.appendChild(li);
+  });
+
+  document.getElementById("badge-personal").textContent = (state.personal.fullName && state.personal.phone && state.personal.email) ? "✓" : "0";
+  document.getElementById("badge-personal").classList.toggle("ok", !!(state.personal.fullName && state.personal.phone && state.personal.email));
+}
+
+/* ======================================================
+   onStateChange: central hook
+   ====================================================== */
+var saveTimer = null;
+function onStateChange(){
+  renderPreview();
+  clearTimeout(saveTimer);
+  saveTimer = setTimeout(saveState, 400);
+}
+
+/* ======================================================
+   TOP TOOLBAR ACTIONS
+   ====================================================== */
+$("#closeBannerBtn").addEventListener("click", function(){
+  $("#eventBanner").classList.add("hidden");
+  document.body.classList.remove("event-banner-visible");
+});
+
+$("#resetBtn").addEventListener("click", function(){
+  showConfirm("This will permanently erase all resume data from this browser. Continue?", function(){
+    localStorage.removeItem(STORAGE_KEY);
+    state = defaultState();
+    fullRender();
+    toast("All data cleared.", "success");
+  });
+});
+
+$("#exportJsonBtn").addEventListener("click", function(){
+  var blob = new Blob([JSON.stringify(state, null, 2)], {type:"application/json"});
+  var url = URL.createObjectURL(blob);
+  var a = document.createElement("a");
+  a.href = url; a.download = (state.personal.fullName ? state.personal.fullName.replace(/\s+/g,'_') : "resume") + "_resumecraft.json";
+  document.body.appendChild(a); a.click(); document.body.removeChild(a);
+  URL.revokeObjectURL(url);
+  toast("Resume data exported as JSON.", "success");
+});
+
+$("#importBtn").addEventListener("click", function(){ $("#importFileInput").click(); });
+$("#importFileInput").addEventListener("change", function(e){
+  var file = e.target.files[0];
+  if(!file) return;
+  var reader = new FileReader();
+  reader.onload = function(ev){
+    try{
+      var parsed = JSON.parse(ev.target.result);
+      showConfirm("Import this file and replace your current resume data?", function(){
+        state = Object.assign(defaultState(), parsed);
+        state.personal = Object.assign(defaultState().personal, parsed.personal||{});
+        state.sectionVisibility = Object.assign(defaultState().sectionVisibility, parsed.sectionVisibility||{});
+        fullRender();
+        saveState();
+        toast("Resume data imported successfully.", "success");
+      });
+    }catch(err){
+      toast("Invalid JSON file. Could not import.", "error");
+    }
+  };
+  reader.readAsText(file);
+  e.target.value = "";
+});
+
+$("#sampleBtn").addEventListener("click", function(){
+  showConfirm("Load a sample resume? This will replace your current data.", function(){
+    loadSampleResume();
+  });
+});
+
+function loadSampleResume(){
+  state = defaultState();
+  state.docMode = "fresher"; state.template = "modern";
+  state.personal = {
+    fullName:"Priya Debbarma", profTitle:"Fresher - Computer Science Graduate", phone:"+91 98765 43210",
+    email:"priya.debbarma@example.com", dob:"2004-03-12", address:"Agartala, Tripura, India",
+    nationality:"Indian", gender:"Female", maritalStatus:"Single", languages:["English","Bengali","Kokborok"],
+    linkedin:"https://linkedin.com/in/example", portfolio:"", github:"https://github.com/example"
+  };
+  state.summary = "Enthusiastic Computer Science graduate with strong fundamentals in programming, databases, and web development. Quick learner, eager to contribute to a growth-oriented organization as a software developer or IT support professional.";
+  state.education = [
+    {degree:"B.Tech, Computer Science & Engineering", institute:"Tripura Institute of Technology", startYear:"2022", endYear:"2026", grade:"8.2 CGPA", location:"Agartala"},
+    {degree:"Higher Secondary (Science)", institute:"Government Higher Secondary School", startYear:"2020", endYear:"2022", grade:"88%", location:"Agartala"}
+  ];
+  state.internships = [
+    {role:"Web Development Intern", org:"Northeast TechWorks", duration:"2 months (May–Jun 2025)", location:"Remote",
+      description:"Built responsive landing pages using HTML, CSS and JavaScript.\nAssisted in fixing 20+ UI bugs reported by QA."}
+  ];
+  state.projects = [
+    {name:"Job Fair Finder App", link:"", techUsed:"HTML, CSS, JavaScript", description:"A simple local-storage based app to track nearby job fairs and application deadlines."}
+  ];
+  state.techSkills = ["HTML","CSS","JavaScript","Java","MySQL","Git"];
+  state.softSkills = ["Communication","Teamwork","Problem Solving","Time Management"];
+  state.certifications = [
+    {name:"Full-Stack Web Development", issuer:"Coursera", year:"2025", type:"Certification"}
+  ];
+  state.hobbies = ["Reading","Badminton","Sketching"];
+  state.declarationEnabled = true;
+  state.declPlace = "Agartala"; state.declDate = new Date().toISOString().slice(0,10); state.declSignature = "Priya Debbarma";
+  state.refsOnRequest = true;
+  fullRender();
+  saveState();
+  toast("Sample resume loaded. Edit any field to personalize it.", "success");
+}
+
+/* ======================================================
+   QUICK START (Job Fair) MODE
+   ====================================================== */
+function applyQuickStartMode(){
+  state.docMode = "fresher";
+  state.template = "minimal";
+  state.pageCount = "1";
+  state.refsOnRequest = true;
+  // Hide heavier/optional sections to keep editor focused for a fast one-pager
+  ["internships","projects","certifications","volunteering"].forEach(function(k){
+    // keep visible but we simply guide the user; nothing forcibly hidden to avoid confusion
+  });
+  fullRender();
+  toast("Quick-Start mode ready. Fill in your details for a one-page fresher resume.", "success");
+  document.querySelector('[data-section-panel="personal"]').scrollIntoView({behavior:"smooth"});
+}
+
+/* ======================================================
+   FULL RENDER (after state replace)
+   ====================================================== */
+function fullRender(){
+  populateSimpleFields();
+  rerenderAllChips();
+  Object.keys(entryConfigs).forEach(renderEntryList);
+  renderSectionVisibilityList();
+  $("#summaryCharCount").textContent = (state.summary||"").length + " / 600";
+  currentPage = 1;
+  renderPreview();
+}
+
+/* ======================================================
+   WELCOME MODAL
+   ====================================================== */
+function closeWelcome(){ $("#welcomeModal").classList.add("hidden"); }
+$("#closeWelcomeBtn").addEventListener("click", closeWelcome);
+$("#qsFairModeBtn").addEventListener("click", function(){ closeWelcome(); applyQuickStartMode(); });
+$("#qsFullModeBtn").addEventListener("click", closeWelcome);
+$("#qsSampleModeBtn").addEventListener("click", function(){ closeWelcome(); loadSampleResume(); });
+$("#qsRestoreModeBtn").addEventListener("click", function(){
+  closeWelcome();
+  var restored = loadState();
+  if(restored){ state = restored; fullRender(); toast("Previous work restored.", "success"); }
+  else { toast("No previous autosave found.", "error"); }
+});
+$("#quickStartTopBtn").addEventListener("click", applyQuickStartMode);
+
+/* ======================================================
+   FINAL REVIEW MODAL + DOWNLOAD
+   ====================================================== */
+$("#finishBtn").addEventListener("click", function(){
+  var p = state.personal;
+  var checks = [
+    {label:"Full name provided", ok: !!p.fullName.trim(), required:true},
+    {label:"Phone number provided", ok: !!p.phone.trim(), required:true},
+    {label:"Email address provided", ok: !!p.email.trim(), required:true},
+    {label:"Profile summary / objective written", ok: !!state.summary.trim(), required:false},
+    {label:"At least one education entry", ok: state.education.length>0, required:false},
+    {label:"At least one experience, internship, or project", ok:(state.experience.length+state.internships.length+state.projects.length)>0, required:false},
+    {label:"Skills listed", ok:(state.techSkills.length+state.softSkills.length)>0, required:false},
+    {label:"Photo settings match your preference", ok:true, required:false}
+  ];
+  var html = "";
+  checks.forEach(function(c){
+    html += '<div class="review-check-item"><i class="fa-solid '+(c.ok?'fa-circle-check ok':'fa-triangle-exclamation warn')+'" aria-hidden="true"></i> '+
+      esc(c.label) + (!c.ok && c.required ? ' <strong style="color:var(--danger);margin-left:6px;">Required</strong>' : (!c.ok ? ' <span class="muted">(recommended)</span>':'')) +
+      '</div>';
+  });
+  $("#reviewChecklist").innerHTML = html;
+  $("#reviewModal").classList.remove("hidden");
+});
+$("#closeReviewBtn").addEventListener("click", function(){ $("#reviewModal").classList.add("hidden"); });
+$("#reviewGoFixBtn").addEventListener("click", function(){ $("#reviewModal").classList.add("hidden"); });
+$("#reviewConfirmDownloadBtn").addEventListener("click", function(){
+  $("#reviewModal").classList.add("hidden");
+  triggerPdfDownload();
+});
+
+function buildPrintableDocument(){
+  var printArea = $("#printArea");
+  printArea.innerHTML = "";
+  var content = buildResumeInnerHTML();
+  var tplClass = "tpl-"+state.template;
+  var pageLimit = parseInt(state.pageCount,10);
+  var pagesToPrint = pageLimit > 0 ? pageLimit : totalPages;
+  for(var i=1;i<=pagesToPrint;i++){
+    printArea.appendChild(createPageEl(content, tplClass, false));
+  }
+}
+
+function triggerPdfDownload(){
+  buildPrintableDocument();
+  $("#printArea").style.display = "block";
+  setTimeout(function(){
+    window.print();
+    setTimeout(function(){ $("#printArea").style.display = "none"; }, 500);
+  }, 80);
+}
+$("#downloadPdfBtn").addEventListener("click", triggerPdfDownload);
+
+$("#downloadPngBtn").addEventListener("click", function(){
+  var activePage = document.getElementById("a4page_"+currentPage);
+  if(!activePage){ toast("Preview not ready yet.", "error"); return; }
+  toast("Generating PNG…");
+  html2canvas(activePage, {scale:3, backgroundColor:"#ffffff"}).then(function(canvas){
+    var link = document.createElement("a");
+    link.download = (state.personal.fullName ? state.personal.fullName.replace(/\s+/g,'_') : "resume") + "_page"+currentPage+".png";
+    link.href = canvas.toDataURL("image/png");
+    link.click();
+    toast("PNG downloaded.", "success");
+  }).catch(function(err){
+    toast("PNG export failed: "+err.message, "error");
+  });
+});
+
+/* ======================================================
+   AI RESUME ASSISTANT (OpenRouter)
+   ====================================================== */
+function loadAiConfig(){
+  var key = localStorage.getItem(AI_KEY_STORAGE) || "";
+  var model = localStorage.getItem(AI_MODEL_STORAGE) || "openrouter/free";
+  $("#openrouterKeyInput").value = key;
+  $("#openrouterModelInput").value = model;
+  updateAiStatus(key);
+}
+function updateAiStatus(key){
+  var dot = $("#aiStatusDot"); var text = $("#aiStatusText");
+  if(key && key.trim() && key.trim() !== "YOUR_OPENROUTER_API_KEY"){
+    dot.classList.add("connected"); text.textContent = "API key configured (stored locally in your browser)";
+  } else {
+    dot.classList.remove("connected"); text.textContent = "No API key configured - AI tools are disabled until you add one";
+  }
+}
+$("#saveAiKeyBtn").addEventListener("click", function(){
+  var key = $("#openrouterKeyInput").value.trim();
+  var model = $("#openrouterModelInput").value.trim() || "openrouter/free";
+  localStorage.setItem(AI_KEY_STORAGE, key);
+  localStorage.setItem(AI_MODEL_STORAGE, model);
+  updateAiStatus(key);
+  toast("AI key saved locally in this browser.", "success");
+});
+$("#clearAiKeyBtn").addEventListener("click", function(){
+  localStorage.removeItem(AI_KEY_STORAGE);
+  $("#openrouterKeyInput").value = "";
+  updateAiStatus("");
+  toast("AI key cleared.");
+});
+
+var aiPromptTemplates = {
+  improveSummary: function(){
+    return "Rewrite the following resume profile summary to be more professional, concise, and impactful (max 4 sentences). Keep it truthful and do not invent facts.\n\nCurrent summary:\n"+(state.summary||"(empty, write one based on the details below)")+"\n\nCandidate title: "+(state.personal.profTitle||"N/A")+"\nSkills: "+state.techSkills.concat(state.softSkills).join(", ");
+  },
+  generateObjective: function(){
+    return "Write a concise, professional career objective (2-3 sentences) for a "+(state.personal.profTitle||"candidate")+" with the following background. Be realistic and do not fabricate experience beyond what's given.\n\nEducation: "+state.education.map(function(e){return e.degree;}).join(", ")+"\nSkills: "+state.techSkills.concat(state.softSkills).join(", ")+"\nExperience: "+state.experience.map(function(e){return e.jobTitle+" at "+e.company;}).join(", ");
+  },
+  rewriteExperience: function(){
+    var exp = state.experience.map(function(e){ return "- "+(e.jobTitle||"")+" at "+(e.company||"")+": "+(e.description||""); }).join("\n");
+    return "Rewrite the following work experience bullet points to be more professional and achievement-oriented, starting each with a strong action verb. Keep facts unchanged, do not invent numbers.\n\n"+(exp || "(no experience entries yet)");
+  },
+  suggestSkills: function(){
+    return "Suggest 10 relevant technical and soft skills for a candidate with the title '"+(state.personal.profTitle||"general candidate")+"' and this summary: "+(state.summary||"N/A")+". Return them as a simple comma-separated list.";
+  },
+  fixGrammar: function(){
+    return "Proofread the following resume text for grammar, spelling, and clarity. Return only the corrected text.\n\nSummary: "+(state.summary||"")+"\n\nExperience notes: "+state.experience.map(function(e){return e.description;}).filter(Boolean).join(" | ");
+  },
+  tailorToJob: function(){
+    var jd = $("#jobDescInput").value.trim();
+    return "Given this job description:\n\n"+(jd||"(no job description provided, please paste one in the ATS Keyword Match section)")+"\n\nSuggest how I should adjust my resume summary and highlight relevant skills from this list: "+state.techSkills.concat(state.softSkills).join(", ")+". Be specific and concise.";
+  },
+  generateFull: function(){
+    return "Based on the following free-text description of my background, generate a professional resume profile summary and 3-4 bullet points of likely key skills. Do not fabricate specific employers or dates; keep it generic where details are missing.\n\nMy background: [Describe your background, experience, and goals here before running this tool]";
+  }
+};
+
+$all("[data-ai-action]").forEach(function(btn){
+  btn.addEventListener("click", function(){
+    var action = btn.dataset.aiAction;
+    $("#aiPromptField").value = aiPromptTemplates[action] ? aiPromptTemplates[action]() : "";
+    $("#aiPromptField").dataset.action = action;
+    $("#aiPromptField").scrollIntoView({behavior:"smooth", block:"center"});
+  });
+});
+
+$("#runAiBtn").addEventListener("click", function(){
+  var key = localStorage.getItem(AI_KEY_STORAGE);
+  var model = localStorage.getItem(AI_MODEL_STORAGE) || "openrouter/free";
+  var prompt = $("#aiPromptField").value.trim();
+  var errorBox = $("#aiErrorBox"); var loadingBox = $("#aiLoadingIndicator"); var outputBox = $("#aiOutputBox");
+  errorBox.classList.add("hidden"); outputBox.classList.add("hidden"); $("#aiApplyRow").style.display = "none";
+
+  if(!prompt){ toast("Please enter or generate a prompt first.", "error"); return; }
+  if(!key || key.trim() === "" || key.trim() === "YOUR_OPENROUTER_API_KEY"){
+    errorBox.classList.remove("hidden");
+    errorBox.textContent = "No valid OpenRouter API key configured. AI features require your own key, add one above under 'AI Resume Assistant'. All other ResumeCraft features work fully without it.";
+    return;
+  }
+
+  loadingBox.classList.remove("hidden");
+  fetch("https://openrouter.ai/api/v1/chat/completions", {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json",
+      "Authorization": "Bearer " + key
+    },
+    body: JSON.stringify({
+      model: model,
+      messages: [{role:"user", content: prompt}]
+    })
+  }).then(function(res){
+    if(!res.ok){ return res.text().then(function(t){ throw new Error("HTTP "+res.status+": "+t.slice(0,200)); }); }
+    return res.json();
+  }).then(function(data){
+    loadingBox.classList.add("hidden");
+    var text = (data.choices && data.choices[0] && data.choices[0].message && data.choices[0].message.content) || "No response text received.";
+    outputBox.textContent = text;
+    outputBox.classList.remove("hidden");
+    $("#aiApplyRow").style.display = "flex";
+    $("#aiOutputBox").dataset.lastText = text;
+  }).catch(function(err){
+    loadingBox.classList.add("hidden");
+    errorBox.classList.remove("hidden");
+    errorBox.textContent = "AI request failed: " + err.message + ". Check your API key, model name, and network connection.";
+  });
+});
+
+$("#aiApplyToSummaryBtn").addEventListener("click", function(){
+  var text = $("#aiOutputBox").dataset.lastText || "";
+  if(!text) return;
+  state.summary = text.trim();
+  $("#summaryText").value = state.summary;
+  $("#summaryCharCount").textContent = state.summary.length + " / 600";
+  onStateChange();
+  toast("Applied to Summary section.", "success");
+});
+$("#aiCopyBtn").addEventListener("click", function(){
+  var text = $("#aiOutputBox").dataset.lastText || "";
+  if(!text) return;
+  navigator.clipboard && navigator.clipboard.writeText(text).then(function(){
+    toast("Copied to clipboard.", "success");
+  }).catch(function(){ toast("Could not copy automatically, please select and copy manually.", "error"); });
+});
+
+/* ======================================================
+   ATS KEYWORD MATCHING
+   ====================================================== */
+var STOP_WORDS = ["the","and","for","with","that","this","are","you","will","have","from","your","our","job","role","work",
+  "team","to","of","in","on","a","an","is","be","as","we","or","at","by","it","also","etc","all","any","can","may"];
+
+$("#matchKeywordsBtn").addEventListener("click", function(){
+  var jd = $("#jobDescInput").value;
+  if(!jd.trim()){ toast("Please paste a job description first.", "error"); return; }
+
+  var words = jd.toLowerCase().match(/[a-zA-Z][a-zA-Z+#.]{2,}/g) || [];
+  var freq = {};
+  words.forEach(function(w){
+    if(STOP_WORDS.indexOf(w) > -1) return;
+    freq[w] = (freq[w]||0)+1;
+  });
+  var sorted = Object.keys(freq).sort(function(a,b){ return freq[b]-freq[a]; }).slice(0,20);
+
+  var resumeText = (state.summary+" "+state.techSkills.join(" ")+" "+state.softSkills.join(" ")+" "+
+    state.experience.map(function(e){return e.jobTitle+" "+e.description;}).join(" ")+" "+
+    state.education.map(function(e){return e.degree;}).join(" ")).toLowerCase();
+
+  var found = [], missing = [];
+  sorted.forEach(function(w){
+    if(resumeText.indexOf(w) > -1) found.push(w); else missing.push(w);
+  });
+
+  var pct = sorted.length ? Math.round((found.length/sorted.length)*100) : 0;
+  var html = '<p style="font-weight:700;">Keyword Match: '+pct+'%</p>';
+  html += '<div class="completeness-bar-wrap"><div class="completeness-bar-fill" style="width:'+pct+'%"></div></div>';
+  html += '<p style="margin-top:12px;font-size:12.5px;font-weight:700;">Found in your resume</p><div>';
+  html += found.length ? found.map(function(w){ return '<span class="keyword-match-chip found"><i class="fa-solid fa-check" aria-hidden="true"></i> '+esc(w)+'</span>'; }).join("") : '<span class="muted" style="font-size:12px;">None yet</span>';
+  html += '</div><p style="margin-top:12px;font-size:12.5px;font-weight:700;">Missing - consider adding (if truthful)</p><div>';
+  html += missing.length ? missing.map(function(w){ return '<span class="keyword-match-chip missing"><i class="fa-solid fa-xmark" aria-hidden="true"></i> '+esc(w)+'</span>'; }).join("") : '<span class="muted" style="font-size:12px;">None - great match!</span>';
+  html += '</div>';
+  $("#keywordResults").innerHTML = html;
+});
+
+/* ======================================================
+   INIT
+   ====================================================== */
+function init(){
+  bindSimpleFields();
+  initChipFields();
+  initEntrySections();
+  initSidebarNav();
+  renderSectionVisibilityList();
+  loadAiConfig();
+  applyMobileDefault();
+
+  var hasSavedData = !!localStorage.getItem(STORAGE_KEY);
+  populateSimpleFields();
+  fullRender();
+
+  if(hasSavedData){
+    $("#welcomeModal").classList.add("hidden");
+  }
+  // else keep welcome modal visible for first-time users
+}
+init();
+
+})();
+</script>
+</body>
+</html>
